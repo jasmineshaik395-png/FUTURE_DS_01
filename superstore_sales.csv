@@ -1,0 +1,1001 @@
+Order ID,Order Date,Ship Mode,Customer Segment,Region,State,Category,Sub-Category,Product Name,Quantity,Unit Price,Discount,Sales,Profit
+ORD-2023-1000,2023-11-24,Second Class,Consumer,East,Florida,Technology,Accessories,Keyboard Pro,9,176.06,0.0,1584.54,292.68
+ORD-2023-1001,2023-11-05,Same Day,Consumer,East,Maryland,Office Supplies,Binders,Clip Binder,5,81.55,0.3,285.42,81.65
+ORD-2023-1002,2023-05-23,Same Day,Consumer,West,Florida,Technology,Accessories,Logitech Mouse,6,1278.87,0.3,5371.25,1152.91
+ORD-2023-1003,2023-03-05,Second Class,Home Office,South,New York,Technology,Accessories,USB Hub,1,1008.83,0.0,1008.83,270.75
+ORD-2023-1004,2023-07-14,First Class,Corporate,North,Ohio,Furniture,Bookcases,Corner Bookcase,5,572.15,0.3,2002.52,241.11
+ORD-2023-1005,2023-05-06,Second Class,Home Office,West,New Jersey,Furniture,Storage,Drawer Unit,1,103.11,0.0,103.11,11.44
+ORD-2023-1006,2023-10-18,Same Day,Home Office,North,Illinois,Technology,Monitors,ViewSonic,5,252.46,0.3,883.61,204.26
+ORD-2023-1007,2023-10-26,Same Day,Home Office,South,New York,Furniture,Tables,Conference Table,1,190.05,0.3,133.03,19.02
+ORD-2023-1008,2023-02-02,Standard Class,Home Office,South,Florida,Furniture,Storage,Drawer Unit,9,633.39,0.0,5700.51,821.61
+ORD-2023-1009,2023-08-21,Standard Class,Home Office,East,Michigan,Office Supplies,Pens,Marker Pack,9,77.44,0.2,557.57,212.79
+ORD-2023-1010,2023-09-29,Standard Class,Consumer,East,Virginia,Office Supplies,Pens,Gel Pens,5,58.9,0.0,294.5,66.39
+ORD-2023-1011,2023-09-06,Same Day,Home Office,East,Missouri,Office Supplies,Binders,Spiral Binder,3,45.2,0.0,135.6,51.15
+ORD-2023-1012,2023-12-20,First Class,Home Office,West,Massachusetts,Office Supplies,Pens,Gel Pens,9,11.08,0.0,99.72,31.5
+ORD-2023-1013,2023-04-28,Standard Class,Home Office,Central,Georgia,Technology,Phones,iPhone 14,2,1362.86,0.0,2725.72,519.96
+ORD-2023-1014,2023-09-06,Same Day,Consumer,West,Arizona,Office Supplies,Binders,Clip Binder,4,38.66,0.1,139.18,40.93
+ORD-2023-1015,2023-01-28,Second Class,Consumer,East,Ohio,Technology,Monitors,"Samsung 32""",4,827.61,0.1,2979.4,557.07
+ORD-2023-1016,2023-02-08,Standard Class,Home Office,South,New York,Office Supplies,Paper,A4 Ream,4,25.31,0.1,91.12,33.94
+ORD-2023-1017,2023-03-26,First Class,Corporate,South,Arizona,Technology,Monitors,"Samsung 32""",9,1009.71,0.0,9087.39,2561.46
+ORD-2023-1018,2023-10-24,Same Day,Consumer,Central,Indiana,Technology,Accessories,Logitech Mouse,9,278.28,0.0,2504.52,408.35
+ORD-2023-1019,2023-02-04,Standard Class,Home Office,West,Colorado,Furniture,Chairs,Executive Chair,2,500.24,0.0,1000.48,123.44
+ORD-2023-1020,2023-06-10,First Class,Home Office,West,Massachusetts,Furniture,Storage,Storage Box,6,753.73,0.2,3617.9,704.99
+ORD-2023-1021,2023-02-21,First Class,Consumer,East,New York,Office Supplies,Binders,Folder Pack,4,84.21,0.3,235.79,62.36
+ORD-2023-1022,2023-12-01,First Class,Consumer,Central,Florida,Technology,Accessories,Logitech Mouse,2,1126.5,0.0,2253.0,560.38
+ORD-2023-1023,2023-04-15,Standard Class,Consumer,North,Arizona,Office Supplies,Envelopes,Padded Envelopes,5,17.43,0.0,87.15,20.84
+ORD-2023-1024,2023-08-15,Standard Class,Consumer,Central,Illinois,Office Supplies,Envelopes,Letter Envelopes,9,57.49,0.1,465.67,108.47
+ORD-2023-1025,2023-06-07,Second Class,Home Office,North,Florida,Technology,Accessories,Keyboard Pro,6,1181.17,0.2,5669.62,1434.02
+ORD-2023-1026,2023-05-02,First Class,Consumer,West,Arizona,Technology,Monitors,"Dell 27""",4,436.87,0.0,1747.48,467.16
+ORD-2023-1027,2023-04-24,Second Class,Consumer,West,California,Furniture,Bookcases,Floating Shelf,4,280.59,0.0,1122.36,153.32
+ORD-2023-1028,2023-09-18,First Class,Consumer,South,Pennsylvania,Office Supplies,Pens,Ballpoint Set,10,15.3,0.1,137.7,37.49
+ORD-2023-1029,2023-06-10,Second Class,Home Office,South,North Carolina,Office Supplies,Paper,Graph Paper,1,92.93,0.2,74.34,24.8
+ORD-2023-1030,2023-12-10,First Class,Home Office,West,Colorado,Furniture,Storage,Filing Cabinet,6,169.73,0.2,814.7,108.22
+ORD-2023-1031,2023-07-29,Same Day,Consumer,North,Washington,Furniture,Bookcases,Corner Bookcase,3,296.68,0.0,890.04,117.8
+ORD-2023-1032,2023-04-18,Same Day,Corporate,South,Ohio,Office Supplies,Pens,Gel Pens,9,80.62,0.0,725.58,238.42
+ORD-2023-1033,2023-05-26,First Class,Consumer,Central,Georgia,Office Supplies,Pens,Ballpoint Set,4,98.47,0.2,315.1,114.37
+ORD-2023-1034,2023-02-07,Same Day,Corporate,South,Georgia,Furniture,Tables,Folding Table,3,83.99,0.0,251.97,44.11
+ORD-2023-1035,2023-04-23,Second Class,Home Office,West,Florida,Office Supplies,Envelopes,Letter Envelopes,8,55.46,0.2,354.94,112.58
+ORD-2023-1036,2023-08-15,Same Day,Consumer,Central,Massachusetts,Office Supplies,Envelopes,Business Envelopes,5,31.34,0.2,125.36,37.26
+ORD-2023-1037,2023-05-03,First Class,Consumer,North,New Jersey,Furniture,Chairs,Task Chair,6,138.02,0.1,745.31,124.81
+ORD-2023-1038,2023-12-28,Same Day,Corporate,West,Arizona,Technology,Monitors,ViewSonic,1,349.91,0.2,279.93,78.07
+ORD-2023-1039,2023-01-11,First Class,Corporate,Central,Washington,Furniture,Storage,Filing Cabinet,7,608.94,0.0,4262.58,634.87
+ORD-2023-1040,2023-05-20,Same Day,Corporate,South,Pennsylvania,Furniture,Chairs,Mesh Chair,8,786.12,0.1,5660.06,895.82
+ORD-2023-1041,2023-12-06,Second Class,Corporate,East,Texas,Technology,Monitors,LG UltraWide,5,599.7,0.1,2698.65,514.71
+ORD-2023-1042,2023-08-04,Standard Class,Home Office,North,Virginia,Technology,Monitors,"Dell 27""",4,992.71,0.0,3970.84,1109.25
+ORD-2023-1043,2023-04-13,Same Day,Consumer,East,Florida,Office Supplies,Binders,Spiral Binder,10,29.34,0.0,293.4,70.48
+ORD-2023-1044,2023-11-07,Standard Class,Home Office,East,Michigan,Technology,Accessories,Logitech Mouse,10,1032.15,0.3,7225.05,1301.81
+ORD-2023-1045,2023-10-31,Standard Class,Home Office,West,Virginia,Technology,Accessories,Logitech Mouse,9,671.15,0.0,6040.35,940.3
+ORD-2023-1046,2023-08-04,Same Day,Home Office,South,Illinois,Technology,Monitors,"Samsung 32""",7,305.4,0.2,1710.24,445.83
+ORD-2023-1047,2023-10-03,Second Class,Corporate,South,New York,Furniture,Storage,Drawer Unit,5,255.58,0.2,1022.32,168.82
+ORD-2023-1048,2023-06-22,Second Class,Corporate,East,Virginia,Furniture,Bookcases,Corner Bookcase,5,713.83,0.0,3569.15,553.29
+ORD-2023-1049,2023-09-22,Second Class,Corporate,West,Tennessee,Technology,Laptops,HP Spectre,8,699.85,0.1,5038.92,1236.13
+ORD-2023-1050,2023-06-06,First Class,Corporate,Central,Virginia,Furniture,Storage,Drawer Unit,8,261.01,0.0,2088.08,278.55
+ORD-2023-1051,2023-10-02,First Class,Corporate,West,Florida,Technology,Laptops,HP Spectre,4,479.56,0.3,1342.77,301.46
+ORD-2023-1052,2023-05-21,Same Day,Home Office,East,Florida,Technology,Accessories,Keyboard Pro,1,882.39,0.0,882.39,248.34
+ORD-2023-1053,2023-05-10,Standard Class,Corporate,South,Maryland,Technology,Phones,OnePlus 11,1,270.0,0.0,270.0,77.0
+ORD-2023-1054,2023-03-02,Same Day,Corporate,Central,Michigan,Furniture,Tables,Folding Table,10,299.87,0.2,2398.96,459.18
+ORD-2023-1055,2023-02-20,Standard Class,Home Office,West,Pennsylvania,Office Supplies,Binders,Folder Pack,4,5.25,0.1,18.9,6.31
+ORD-2023-1056,2023-08-29,First Class,Home Office,North,Massachusetts,Technology,Laptops,ThinkPad X1,2,1046.71,0.3,1465.39,339.75
+ORD-2023-1057,2023-04-12,Second Class,Corporate,South,New York,Technology,Laptops,MacBook Pro,1,290.59,0.2,232.47,64.07
+ORD-2023-1058,2023-08-13,Same Day,Corporate,East,Massachusetts,Furniture,Bookcases,Cabinet,2,720.38,0.2,1152.61,147.0
+ORD-2023-1059,2023-02-16,Standard Class,Home Office,West,Pennsylvania,Office Supplies,Paper,Sticky Notes,8,31.42,0.2,201.09,58.01
+ORD-2023-1060,2023-09-09,First Class,Corporate,East,Florida,Furniture,Bookcases,Cabinet,3,579.45,0.1,1564.52,278.83
+ORD-2023-1061,2023-10-09,First Class,Corporate,East,Florida,Furniture,Chairs,Task Chair,7,673.95,0.2,3774.12,553.2
+ORD-2023-1062,2023-01-28,Same Day,Home Office,West,Texas,Office Supplies,Pens,Gel Pens,4,32.36,0.3,90.61,26.93
+ORD-2023-1063,2023-01-15,Standard Class,Home Office,Central,Missouri,Technology,Laptops,ThinkPad X1,7,185.15,0.1,1166.44,325.45
+ORD-2023-1064,2023-11-28,Same Day,Corporate,West,Tennessee,Furniture,Bookcases,Floating Shelf,4,184.14,0.2,589.25,88.82
+ORD-2023-1065,2023-03-11,First Class,Home Office,East,California,Furniture,Storage,Drawer Unit,5,682.98,0.3,2390.43,356.34
+ORD-2023-1066,2023-03-18,Same Day,Corporate,South,Massachusetts,Office Supplies,Envelopes,Padded Envelopes,6,27.69,0.1,149.53,37.69
+ORD-2023-1067,2023-07-30,Second Class,Corporate,East,Tennessee,Furniture,Storage,Shelf Unit,1,775.05,0.0,775.05,142.36
+ORD-2023-1068,2023-08-14,Second Class,Home Office,East,Arizona,Office Supplies,Envelopes,Letter Envelopes,3,30.18,0.2,72.43,24.24
+ORD-2023-1069,2023-11-29,Same Day,Home Office,East,Missouri,Furniture,Storage,Drawer Unit,1,249.03,0.0,249.03,48.5
+ORD-2023-1070,2023-02-16,First Class,Consumer,South,California,Technology,Phones,OnePlus 11,1,520.34,0.1,468.31,81.12
+ORD-2023-1071,2023-09-29,Standard Class,Consumer,South,Colorado,Office Supplies,Binders,Spiral Binder,7,91.72,0.0,642.04,161.66
+ORD-2023-1072,2023-11-23,First Class,Corporate,North,Missouri,Furniture,Bookcases,5-Shelf Bookcase,3,760.57,0.0,2281.71,370.79
+ORD-2023-1073,2023-08-06,Same Day,Corporate,North,Florida,Furniture,Bookcases,Corner Bookcase,4,338.45,0.3,947.66,124.68
+ORD-2023-1074,2023-12-04,Same Day,Home Office,South,Michigan,Furniture,Chairs,Ergonomic Pro,4,333.67,0.2,1067.74,136.2
+ORD-2023-1075,2023-12-04,Same Day,Corporate,West,Texas,Office Supplies,Paper,A4 Ream,10,91.41,0.0,914.1,314.95
+ORD-2023-1076,2023-03-31,First Class,Consumer,West,Tennessee,Technology,Accessories,USB Hub,5,1132.51,0.0,5662.55,977.24
+ORD-2023-1077,2023-04-26,Standard Class,Corporate,South,North Carolina,Office Supplies,Pens,Ballpoint Set,9,76.16,0.0,685.44,216.06
+ORD-2023-1078,2023-11-23,First Class,Consumer,North,Colorado,Technology,Laptops,HP Spectre,4,989.1,0.3,2769.48,536.97
+ORD-2023-1079,2023-07-29,Same Day,Corporate,East,Florida,Technology,Phones,iPhone 14,2,390.46,0.0,780.92,189.38
+ORD-2023-1080,2023-12-23,Standard Class,Home Office,Central,Tennessee,Furniture,Tables,Folding Table,10,765.1,0.0,7651.0,952.96
+ORD-2023-1081,2023-08-16,First Class,Home Office,West,Texas,Furniture,Chairs,Task Chair,7,777.11,0.1,4895.79,554.45
+ORD-2023-1082,2023-04-19,Second Class,Consumer,Central,Maryland,Technology,Phones,Pixel 7,4,149.48,0.0,597.92,156.25
+ORD-2023-1083,2023-04-30,Second Class,Consumer,North,Missouri,Technology,Phones,Pixel 7,5,1207.85,0.0,6039.25,941.89
+ORD-2023-1084,2023-05-02,Standard Class,Corporate,Central,Illinois,Furniture,Chairs,Executive Chair,7,616.88,0.0,4318.16,652.87
+ORD-2023-1085,2023-02-25,First Class,Home Office,South,Massachusetts,Office Supplies,Binders,3-Ring Binder,1,43.15,0.3,30.2,6.93
+ORD-2023-1086,2023-12-31,Second Class,Home Office,South,New York,Technology,Phones,Pixel 7,3,448.77,0.0,1346.31,275.02
+ORD-2023-1087,2023-11-02,Standard Class,Consumer,Central,Missouri,Furniture,Storage,Shelf Unit,4,719.43,0.1,2589.95,364.89
+ORD-2023-1088,2023-02-18,Second Class,Corporate,North,Tennessee,Furniture,Bookcases,Floating Shelf,2,141.46,0.3,198.04,33.96
+ORD-2023-1089,2023-03-08,First Class,Corporate,Central,Arizona,Technology,Accessories,Logitech Mouse,1,1454.18,0.2,1163.34,257.07
+ORD-2023-1090,2023-03-21,First Class,Home Office,South,Florida,Technology,Phones,Pixel 7,5,882.45,0.2,3529.8,829.47
+ORD-2023-1091,2023-11-26,First Class,Consumer,Central,Michigan,Technology,Accessories,Logitech Mouse,6,558.98,0.3,2347.72,485.75
+ORD-2023-1092,2023-03-14,Same Day,Corporate,East,New Jersey,Technology,Laptops,HP Spectre,3,586.58,0.2,1407.79,327.59
+ORD-2023-1093,2023-01-27,Same Day,Corporate,West,Arizona,Technology,Phones,iPhone 14,8,930.26,0.2,5953.66,1006.31
+ORD-2023-1094,2023-08-09,Second Class,Consumer,East,Washington,Furniture,Storage,Drawer Unit,10,227.18,0.0,2271.8,394.78
+ORD-2023-1095,2023-05-29,Same Day,Home Office,North,Pennsylvania,Technology,Phones,OnePlus 11,3,601.3,0.3,1262.73,328.84
+ORD-2023-1096,2023-02-06,Same Day,Consumer,South,New York,Office Supplies,Paper,Graph Paper,6,72.4,0.1,390.96,102.48
+ORD-2023-1097,2023-07-27,First Class,Home Office,East,New York,Furniture,Tables,Folding Table,7,255.19,0.2,1429.06,160.17
+ORD-2023-1098,2023-06-08,Standard Class,Consumer,North,Indiana,Technology,Accessories,Keyboard Pro,9,331.16,0.3,2086.31,545.75
+ORD-2023-1099,2023-05-01,Second Class,Consumer,East,New York,Technology,Accessories,Keyboard Pro,3,1429.37,0.2,3430.49,872.39
+ORD-2023-1100,2023-08-18,Same Day,Consumer,Central,New York,Office Supplies,Pens,Highlighters,8,31.09,0.0,248.72,67.99
+ORD-2023-1101,2023-02-07,First Class,Consumer,North,Michigan,Furniture,Storage,Filing Cabinet,2,783.71,0.2,1253.94,188.89
+ORD-2023-1102,2023-08-25,Second Class,Home Office,Central,New Jersey,Office Supplies,Paper,Graph Paper,10,10.88,0.0,108.8,38.73
+ORD-2023-1103,2023-06-25,Same Day,Consumer,East,Massachusetts,Office Supplies,Binders,3-Ring Binder,9,40.42,0.0,363.78,101.76
+ORD-2023-1104,2023-06-23,Standard Class,Corporate,Central,Missouri,Technology,Accessories,Logitech Mouse,7,462.01,0.2,2587.26,696.68
+ORD-2023-1105,2023-06-20,Same Day,Corporate,East,Illinois,Office Supplies,Binders,Folder Pack,10,58.1,0.3,406.7,143.36
+ORD-2023-1106,2023-03-07,First Class,Consumer,Central,Michigan,Technology,Monitors,"Samsung 32""",3,1429.2,0.0,4287.6,788.51
+ORD-2023-1107,2023-03-12,Standard Class,Home Office,West,New Jersey,Technology,Accessories,Logitech Mouse,10,240.02,0.3,1680.14,429.75
+ORD-2023-1108,2023-03-26,Second Class,Home Office,South,Massachusetts,Technology,Monitors,"Samsung 32""",10,463.15,0.2,3705.2,687.57
+ORD-2023-1109,2023-08-29,Same Day,Corporate,West,Indiana,Furniture,Storage,Shelf Unit,9,196.68,0.2,1416.1,166.33
+ORD-2023-1110,2023-05-09,Standard Class,Home Office,East,Indiana,Office Supplies,Envelopes,Padded Envelopes,2,30.92,0.2,49.47,11.7
+ORD-2023-1111,2023-08-12,Same Day,Consumer,East,Texas,Technology,Monitors,"Samsung 32""",7,777.91,0.0,5445.37,999.98
+ORD-2023-1112,2023-06-13,Standard Class,Consumer,East,Michigan,Office Supplies,Pens,Marker Pack,8,72.03,0.1,518.62,166.35
+ORD-2023-1113,2023-02-10,Same Day,Home Office,East,Florida,Furniture,Tables,Conference Table,5,167.73,0.3,587.05,103.59
+ORD-2023-1114,2023-08-23,Second Class,Home Office,East,Illinois,Technology,Monitors,"Dell 27""",5,672.4,0.1,3025.8,540.79
+ORD-2023-1115,2023-12-09,Standard Class,Home Office,East,Washington,Office Supplies,Pens,Ballpoint Set,8,40.46,0.3,226.58,48.24
+ORD-2023-1116,2023-02-04,Standard Class,Consumer,North,Virginia,Technology,Phones,Pixel 7,9,540.89,0.3,3407.61,733.76
+ORD-2023-1117,2023-12-23,Same Day,Consumer,South,Texas,Office Supplies,Binders,Spiral Binder,5,89.15,0.0,445.75,168.5
+ORD-2023-1118,2023-09-21,Second Class,Consumer,South,Michigan,Office Supplies,Envelopes,Padded Envelopes,6,67.29,0.0,403.74,93.83
+ORD-2023-1119,2023-07-08,Second Class,Corporate,South,Tennessee,Furniture,Storage,Shelf Unit,8,654.05,0.0,5232.4,891.8
+ORD-2023-1120,2023-02-10,Standard Class,Corporate,South,New York,Office Supplies,Binders,Folder Pack,6,62.25,0.1,336.15,80.67
+ORD-2023-1121,2023-08-16,Same Day,Home Office,North,North Carolina,Furniture,Chairs,Task Chair,1,539.01,0.3,377.31,62.69
+ORD-2023-1122,2023-01-16,Standard Class,Consumer,West,Georgia,Office Supplies,Envelopes,Letter Envelopes,6,8.08,0.0,48.48,16.11
+ORD-2023-1123,2023-07-09,First Class,Home Office,North,Washington,Furniture,Chairs,Executive Chair,6,259.72,0.3,1090.82,132.8
+ORD-2023-1124,2023-09-23,Same Day,Corporate,South,Ohio,Office Supplies,Paper,Sticky Notes,10,51.66,0.0,516.6,121.11
+ORD-2023-1125,2023-02-07,First Class,Home Office,South,Virginia,Technology,Monitors,"Dell 27""",2,847.5,0.0,1695.0,420.29
+ORD-2023-1126,2023-12-25,Second Class,Consumer,West,Georgia,Furniture,Tables,Standing Desk,8,478.9,0.2,3064.96,357.62
+ORD-2023-1127,2023-02-14,Same Day,Home Office,East,Arizona,Furniture,Storage,Shelf Unit,10,780.11,0.1,7020.99,1031.56
+ORD-2023-1128,2023-09-22,Standard Class,Corporate,North,Florida,Technology,Laptops,MacBook Pro,9,271.87,0.3,1712.78,314.74
+ORD-2023-1129,2023-09-23,First Class,Home Office,North,Illinois,Technology,Accessories,Keyboard Pro,5,940.92,0.2,3763.68,1047.4
+ORD-2023-1130,2023-03-20,Standard Class,Consumer,West,Texas,Office Supplies,Pens,Ballpoint Set,10,59.35,0.2,474.8,154.32
+ORD-2023-1131,2023-09-12,Same Day,Consumer,Central,Michigan,Furniture,Bookcases,Cabinet,8,123.14,0.1,886.61,130.15
+ORD-2023-1132,2023-06-24,First Class,Home Office,Central,Washington,Technology,Accessories,USB Hub,3,1152.96,0.0,3458.88,745.65
+ORD-2023-1133,2023-05-17,First Class,Consumer,South,Washington,Technology,Laptops,Dell XPS,10,656.3,0.0,6563.0,1819.63
+ORD-2023-1134,2023-06-10,First Class,Corporate,West,Tennessee,Technology,Monitors,ViewSonic,1,180.57,0.0,180.57,32.94
+ORD-2023-1135,2023-06-30,Same Day,Home Office,East,Michigan,Technology,Accessories,Webcam HD,9,61.86,0.0,556.74,139.2
+ORD-2023-1136,2023-07-26,Second Class,Home Office,North,Virginia,Technology,Monitors,"Dell 27""",9,468.47,0.2,3372.98,643.98
+ORD-2023-1137,2023-11-16,First Class,Corporate,Central,New Jersey,Technology,Laptops,Dell XPS,9,1411.48,0.2,10162.66,2103.5
+ORD-2023-1138,2023-01-21,Same Day,Corporate,East,Illinois,Technology,Laptops,ThinkPad X1,10,1345.04,0.0,13450.4,2359.88
+ORD-2023-1139,2023-11-12,First Class,Home Office,North,Tennessee,Office Supplies,Pens,Gel Pens,1,98.09,0.2,78.47,20.82
+ORD-2023-1140,2023-12-19,Second Class,Home Office,East,Texas,Office Supplies,Envelopes,Padded Envelopes,10,73.51,0.1,661.59,156.53
+ORD-2023-1141,2023-12-15,Same Day,Consumer,West,New Jersey,Technology,Phones,Samsung Galaxy,7,269.58,0.2,1509.65,415.92
+ORD-2023-1142,2023-02-01,Same Day,Home Office,West,Indiana,Office Supplies,Binders,Folder Pack,7,91.65,0.0,641.55,197.81
+ORD-2023-1143,2023-12-13,First Class,Consumer,North,Missouri,Office Supplies,Envelopes,Bubble Mailers,5,33.27,0.0,166.35,56.04
+ORD-2023-1144,2023-12-20,First Class,Home Office,South,Michigan,Furniture,Storage,Drawer Unit,2,471.1,0.1,847.98,151.49
+ORD-2023-1145,2023-03-16,Same Day,Corporate,North,North Carolina,Technology,Accessories,Logitech Mouse,8,360.28,0.2,2305.79,566.98
+ORD-2023-1146,2023-03-12,Second Class,Consumer,East,Georgia,Office Supplies,Binders,Spiral Binder,1,49.88,0.3,34.92,12.18
+ORD-2023-1147,2023-01-03,Second Class,Corporate,Central,Michigan,Technology,Monitors,ViewSonic,6,463.85,0.3,1948.17,447.66
+ORD-2023-1148,2023-10-01,Same Day,Consumer,East,Tennessee,Technology,Monitors,LG UltraWide,3,1408.08,0.0,4224.24,655.7
+ORD-2023-1149,2023-10-18,Same Day,Corporate,Central,Illinois,Technology,Accessories,USB Hub,9,728.63,0.0,6557.67,1642.75
+ORD-2023-1150,2023-11-28,First Class,Home Office,North,Michigan,Office Supplies,Binders,3-Ring Binder,10,63.04,0.3,441.28,163.92
+ORD-2023-1151,2023-08-07,Standard Class,Home Office,Central,Pennsylvania,Furniture,Chairs,Mesh Chair,3,753.79,0.1,2035.23,256.84
+ORD-2023-1152,2023-05-17,First Class,Home Office,North,Georgia,Furniture,Chairs,Task Chair,1,415.08,0.3,290.56,43.65
+ORD-2023-1153,2023-12-27,Second Class,Corporate,North,Georgia,Office Supplies,Paper,Sticky Notes,3,98.94,0.0,296.82,84.55
+ORD-2023-1154,2023-10-09,Standard Class,Home Office,South,Indiana,Office Supplies,Binders,Spiral Binder,8,92.14,0.0,737.12,162.99
+ORD-2023-1155,2023-10-08,Same Day,Corporate,Central,Florida,Technology,Laptops,MacBook Pro,4,1089.53,0.1,3922.31,1022.73
+ORD-2023-1156,2023-08-21,Standard Class,Home Office,West,Missouri,Office Supplies,Envelopes,Business Envelopes,8,7.07,0.0,56.56,20.19
+ORD-2023-1157,2023-04-22,Standard Class,Corporate,Central,Missouri,Technology,Phones,OnePlus 11,1,1405.15,0.0,1405.15,269.64
+ORD-2023-1158,2023-04-03,Same Day,Corporate,West,Washington,Office Supplies,Envelopes,Padded Envelopes,7,88.08,0.0,616.56,202.01
+ORD-2023-1159,2023-06-28,Second Class,Home Office,East,California,Technology,Monitors,LG UltraWide,1,1468.81,0.1,1321.93,296.4
+ORD-2023-1160,2023-04-28,Second Class,Corporate,West,Florida,Furniture,Bookcases,Corner Bookcase,1,381.85,0.0,381.85,48.37
+ORD-2023-1161,2023-02-04,Standard Class,Home Office,East,Georgia,Office Supplies,Paper,Graph Paper,1,25.64,0.0,25.64,6.03
+ORD-2023-1162,2023-05-29,First Class,Consumer,West,Illinois,Office Supplies,Pens,Highlighters,9,10.79,0.2,77.69,28.62
+ORD-2023-1163,2023-03-31,Same Day,Corporate,South,Indiana,Office Supplies,Envelopes,Letter Envelopes,6,33.49,0.0,200.94,69.48
+ORD-2023-1164,2023-08-31,Standard Class,Corporate,West,Missouri,Technology,Accessories,Keyboard Pro,7,1453.29,0.0,10173.03,1909.06
+ORD-2023-1165,2023-06-19,Second Class,Home Office,East,Texas,Furniture,Bookcases,5-Shelf Bookcase,5,515.58,0.0,2577.9,314.34
+ORD-2023-1166,2023-10-28,First Class,Corporate,Central,California,Technology,Monitors,LG UltraWide,4,1408.88,0.1,5071.97,1393.3
+ORD-2023-1167,2023-12-23,First Class,Consumer,Central,Michigan,Office Supplies,Binders,Clip Binder,7,34.3,0.0,240.1,72.58
+ORD-2023-1168,2023-09-12,First Class,Consumer,South,New Jersey,Technology,Monitors,"Samsung 32""",7,116.29,0.0,814.03,153.38
+ORD-2023-1169,2023-10-27,Second Class,Consumer,Central,New Jersey,Office Supplies,Envelopes,Padded Envelopes,4,52.43,0.3,146.8,55.76
+ORD-2023-1170,2023-06-22,First Class,Consumer,North,Pennsylvania,Furniture,Storage,Shelf Unit,3,431.59,0.2,1035.82,201.08
+ORD-2023-1171,2023-01-31,Same Day,Consumer,Central,Illinois,Technology,Phones,iPhone 14,4,148.55,0.1,534.78,108.7
+ORD-2023-1172,2023-11-13,Same Day,Consumer,Central,California,Furniture,Storage,Filing Cabinet,1,277.81,0.0,277.81,41.73
+ORD-2023-1173,2023-12-24,Second Class,Home Office,South,Georgia,Technology,Phones,iPhone 14,4,948.68,0.1,3415.25,561.57
+ORD-2023-1174,2023-07-27,Standard Class,Corporate,South,Texas,Office Supplies,Binders,Spiral Binder,2,50.22,0.3,70.31,14.88
+ORD-2023-1175,2023-03-29,Standard Class,Home Office,East,Indiana,Furniture,Storage,Drawer Unit,1,728.92,0.2,583.14,86.19
+ORD-2023-1176,2023-01-24,First Class,Consumer,East,California,Office Supplies,Pens,Ballpoint Set,4,72.71,0.1,261.76,98.74
+ORD-2023-1177,2023-06-03,First Class,Home Office,West,Washington,Office Supplies,Binders,Clip Binder,3,12.45,0.3,26.14,10.07
+ORD-2023-1178,2023-01-28,Same Day,Corporate,East,New Jersey,Furniture,Tables,Standing Desk,1,644.15,0.0,644.15,88.26
+ORD-2023-1179,2023-07-12,First Class,Home Office,South,Georgia,Technology,Monitors,"Dell 27""",2,168.96,0.3,236.54,41.24
+ORD-2023-1180,2023-07-19,First Class,Consumer,North,Massachusetts,Furniture,Chairs,Ergonomic Pro,6,153.61,0.1,829.49,120.6
+ORD-2023-1181,2023-10-12,First Class,Consumer,Central,Missouri,Furniture,Chairs,Ergonomic Pro,2,644.8,0.0,1289.6,169.28
+ORD-2023-1182,2023-07-18,Same Day,Home Office,East,Pennsylvania,Office Supplies,Binders,Spiral Binder,3,18.86,0.0,56.58,16.31
+ORD-2023-1183,2023-08-04,Second Class,Corporate,North,Tennessee,Furniture,Chairs,Task Chair,10,409.66,0.0,4096.6,779.97
+ORD-2023-1184,2023-06-20,Same Day,Corporate,Central,Colorado,Furniture,Bookcases,Cabinet,3,514.31,0.1,1388.64,185.07
+ORD-2023-1185,2023-07-23,Same Day,Corporate,North,North Carolina,Furniture,Storage,Storage Box,7,751.09,0.2,4206.1,509.75
+ORD-2023-1186,2023-10-09,First Class,Corporate,East,New York,Office Supplies,Envelopes,Bubble Mailers,7,33.77,0.0,236.39,77.67
+ORD-2023-1187,2023-08-05,Same Day,Home Office,South,Missouri,Technology,Monitors,ViewSonic,9,1389.07,0.0,12501.63,3230.11
+ORD-2023-1188,2023-07-04,First Class,Consumer,Central,Pennsylvania,Office Supplies,Paper,A4 Ream,10,69.36,0.1,624.24,239.72
+ORD-2023-1189,2023-06-19,Second Class,Corporate,South,Indiana,Technology,Phones,iPhone 14,9,859.09,0.0,7731.81,1589.89
+ORD-2023-1190,2023-12-14,Same Day,Consumer,Central,Florida,Office Supplies,Binders,Folder Pack,5,16.03,0.3,56.1,13.21
+ORD-2023-1191,2023-06-09,Same Day,Corporate,North,Florida,Furniture,Tables,Folding Table,8,405.76,0.0,3246.08,577.53
+ORD-2023-1192,2023-02-28,Second Class,Home Office,East,Indiana,Furniture,Chairs,Executive Chair,3,318.31,0.1,859.44,108.18
+ORD-2023-1193,2023-07-27,Second Class,Consumer,West,Massachusetts,Technology,Monitors,ViewSonic,10,672.85,0.0,6728.5,1704.38
+ORD-2023-1194,2023-02-02,Second Class,Corporate,Central,Massachusetts,Technology,Laptops,ThinkPad X1,2,430.41,0.3,602.57,117.72
+ORD-2023-1195,2023-07-18,Same Day,Corporate,Central,Colorado,Furniture,Chairs,Task Chair,3,588.31,0.2,1411.94,223.25
+ORD-2023-1196,2023-12-11,Standard Class,Corporate,West,Pennsylvania,Furniture,Chairs,Executive Chair,6,447.79,0.0,2686.74,421.1
+ORD-2023-1197,2023-08-05,First Class,Corporate,West,Illinois,Furniture,Tables,Conference Table,3,404.72,0.0,1214.16,231.5
+ORD-2023-1198,2023-09-06,Same Day,Corporate,West,Arizona,Technology,Monitors,ViewSonic,8,758.61,0.0,6068.88,1168.6
+ORD-2023-1199,2023-05-21,Same Day,Corporate,West,Missouri,Office Supplies,Pens,Marker Pack,9,78.64,0.0,707.76,217.68
+ORD-2023-1200,2023-01-22,Second Class,Consumer,South,Michigan,Office Supplies,Binders,Clip Binder,1,82.59,0.1,74.33,27.19
+ORD-2023-1201,2023-03-02,Second Class,Consumer,West,Ohio,Technology,Accessories,Webcam HD,4,1217.89,0.2,3897.25,877.34
+ORD-2023-1202,2023-06-15,Same Day,Consumer,North,Texas,Furniture,Bookcases,5-Shelf Bookcase,5,171.36,0.0,856.8,101.24
+ORD-2023-1203,2023-06-14,First Class,Consumer,West,Arizona,Office Supplies,Envelopes,Business Envelopes,7,88.61,0.0,620.27,175.23
+ORD-2023-1204,2023-05-23,Standard Class,Home Office,North,New York,Furniture,Storage,Drawer Unit,8,582.05,0.2,3725.12,524.48
+ORD-2023-1205,2023-08-08,First Class,Corporate,West,Missouri,Furniture,Bookcases,Floating Shelf,10,693.74,0.3,4856.18,843.05
+ORD-2023-1206,2023-01-24,Second Class,Consumer,East,Massachusetts,Office Supplies,Envelopes,Letter Envelopes,8,24.22,0.3,135.63,50.68
+ORD-2023-1207,2023-11-29,First Class,Home Office,North,North Carolina,Technology,Accessories,Logitech Mouse,2,589.17,0.1,1060.51,250.9
+ORD-2023-1208,2023-12-25,Second Class,Consumer,West,Tennessee,Furniture,Chairs,Ergonomic Pro,2,242.86,0.0,485.72,51.35
+ORD-2023-1209,2023-06-25,Second Class,Consumer,East,Washington,Furniture,Tables,Folding Table,2,153.75,0.0,307.5,36.08
+ORD-2023-1210,2023-03-10,First Class,Corporate,West,Ohio,Technology,Phones,Samsung Galaxy,3,1383.85,0.0,4151.55,686.84
+ORD-2023-1211,2023-02-21,First Class,Corporate,West,Illinois,Technology,Monitors,"Samsung 32""",4,451.6,0.2,1445.12,360.12
+ORD-2023-1212,2023-05-26,Second Class,Home Office,East,Washington,Office Supplies,Pens,Marker Pack,5,80.41,0.0,402.05,120.25
+ORD-2023-1213,2023-02-27,First Class,Corporate,West,Illinois,Furniture,Chairs,Ergonomic Pro,7,489.23,0.3,2397.23,288.98
+ORD-2023-1214,2023-08-30,Second Class,Corporate,East,Texas,Technology,Phones,iPhone 14,1,1425.59,0.3,997.91,219.68
+ORD-2023-1215,2023-08-01,Second Class,Home Office,South,North Carolina,Office Supplies,Envelopes,Letter Envelopes,2,24.3,0.0,48.6,14.9
+ORD-2023-1216,2023-07-20,Same Day,Home Office,Central,Georgia,Office Supplies,Paper,Sticky Notes,1,16.02,0.2,12.82,4.1
+ORD-2023-1217,2023-06-08,Standard Class,Home Office,West,Pennsylvania,Technology,Phones,Samsung Galaxy,8,1431.87,0.3,8018.47,1509.24
+ORD-2023-1218,2023-07-10,First Class,Consumer,West,Arizona,Office Supplies,Pens,Ballpoint Set,5,97.63,0.3,341.7,76.5
+ORD-2023-1219,2023-08-22,Second Class,Home Office,Central,Virginia,Furniture,Chairs,Mesh Chair,3,154.09,0.3,323.59,37.34
+ORD-2023-1220,2023-09-18,Same Day,Consumer,East,Virginia,Technology,Phones,Samsung Galaxy,7,1384.33,0.0,9690.31,2199.49
+ORD-2023-1221,2023-12-02,First Class,Corporate,South,North Carolina,Technology,Accessories,Keyboard Pro,2,878.73,0.0,1757.46,312.25
+ORD-2023-1222,2023-09-22,First Class,Corporate,East,New Jersey,Furniture,Chairs,Mesh Chair,2,85.74,0.2,137.18,24.09
+ORD-2023-1223,2023-11-15,Second Class,Consumer,West,Illinois,Furniture,Bookcases,Cabinet,1,97.22,0.3,68.05,12.29
+ORD-2023-1224,2023-01-05,Second Class,Consumer,North,Indiana,Technology,Monitors,"Samsung 32""",4,658.73,0.0,2634.92,653.3
+ORD-2023-1225,2023-02-17,Standard Class,Corporate,East,Maryland,Technology,Monitors,"Samsung 32""",2,782.87,0.2,1252.59,286.78
+ORD-2023-1226,2023-08-11,Same Day,Corporate,West,New Jersey,Technology,Accessories,USB Hub,6,706.5,0.0,4239.0,1089.22
+ORD-2023-1227,2023-10-27,Same Day,Corporate,East,New Jersey,Technology,Phones,Samsung Galaxy,7,225.07,0.1,1417.94,276.07
+ORD-2023-1228,2023-05-16,Standard Class,Home Office,East,Ohio,Technology,Laptops,ThinkPad X1,6,265.07,0.1,1431.38,317.45
+ORD-2023-1229,2023-12-13,Same Day,Corporate,North,Missouri,Furniture,Tables,Standing Desk,9,412.67,0.0,3714.03,430.57
+ORD-2023-1230,2023-02-01,Standard Class,Corporate,West,Maryland,Technology,Laptops,HP Spectre,10,425.29,0.0,4252.9,765.96
+ORD-2023-1231,2023-11-27,Standard Class,Consumer,South,Massachusetts,Technology,Phones,Pixel 7,1,293.58,0.1,264.22,57.99
+ORD-2023-1232,2023-07-15,First Class,Consumer,South,North Carolina,Technology,Accessories,Keyboard Pro,8,1330.96,0.0,10647.68,2549.49
+ORD-2023-1233,2023-09-13,First Class,Consumer,South,Washington,Office Supplies,Envelopes,Letter Envelopes,3,80.73,0.0,242.19,78.36
+ORD-2023-1234,2023-10-06,Same Day,Home Office,East,Virginia,Furniture,Bookcases,Cabinet,10,359.63,0.0,3596.3,570.88
+ORD-2023-1235,2023-01-16,Second Class,Home Office,North,Pennsylvania,Technology,Monitors,"Samsung 32""",2,409.39,0.3,573.15,92.49
+ORD-2023-1236,2023-04-23,Second Class,Consumer,Central,Maryland,Furniture,Bookcases,Corner Bookcase,6,582.29,0.0,3493.74,588.03
+ORD-2023-1237,2023-06-30,First Class,Corporate,Central,Pennsylvania,Office Supplies,Binders,Spiral Binder,8,62.16,0.0,497.28,151.55
+ORD-2023-1238,2023-01-01,Second Class,Corporate,North,New Jersey,Office Supplies,Binders,Spiral Binder,1,92.14,0.0,92.14,33.39
+ORD-2023-1239,2023-07-06,First Class,Corporate,East,New Jersey,Furniture,Storage,Filing Cabinet,3,607.29,0.3,1275.31,244.17
+ORD-2023-1240,2023-11-29,Second Class,Home Office,North,Washington,Technology,Accessories,Keyboard Pro,5,1114.29,0.0,5571.45,1555.77
+ORD-2023-1241,2023-10-21,First Class,Home Office,South,Colorado,Office Supplies,Paper,Legal Pad,4,52.14,0.0,208.56,71.78
+ORD-2023-1242,2023-05-02,First Class,Home Office,North,Massachusetts,Furniture,Tables,Standing Desk,1,259.67,0.0,259.67,45.66
+ORD-2023-1243,2023-01-01,Same Day,Consumer,East,Tennessee,Furniture,Storage,Shelf Unit,7,350.25,0.2,1961.4,320.86
+ORD-2023-1244,2023-12-18,First Class,Consumer,West,California,Technology,Monitors,"Dell 27""",6,428.64,0.1,2314.66,405.62
+ORD-2023-1245,2023-02-08,Standard Class,Home Office,Central,Arizona,Technology,Accessories,Webcam HD,3,930.61,0.0,2791.83,505.69
+ORD-2023-1246,2023-04-08,Second Class,Corporate,South,Florida,Office Supplies,Pens,Highlighters,1,51.64,0.0,51.64,14.2
+ORD-2023-1247,2023-08-07,Standard Class,Consumer,East,Ohio,Furniture,Storage,Storage Box,3,783.48,0.0,2350.44,312.03
+ORD-2023-1248,2023-07-23,Same Day,Home Office,South,Pennsylvania,Furniture,Bookcases,5-Shelf Bookcase,6,345.97,0.0,2075.82,300.12
+ORD-2023-1249,2023-05-15,Standard Class,Home Office,West,New York,Furniture,Chairs,Executive Chair,6,378.07,0.0,2268.42,351.21
+ORD-2023-1250,2023-07-18,First Class,Corporate,Central,New York,Furniture,Storage,Storage Box,7,594.3,0.2,3328.08,589.21
+ORD-2023-1251,2023-12-13,Second Class,Consumer,Central,Ohio,Technology,Phones,OnePlus 11,4,232.97,0.1,838.69,151.51
+ORD-2023-1252,2023-11-18,Standard Class,Home Office,West,New York,Office Supplies,Pens,Highlighters,7,86.38,0.2,483.73,141.48
+ORD-2023-1253,2023-01-07,Second Class,Corporate,Central,Illinois,Office Supplies,Envelopes,Letter Envelopes,10,94.27,0.0,942.7,293.45
+ORD-2023-1254,2023-02-21,Same Day,Corporate,North,Tennessee,Office Supplies,Pens,Gel Pens,10,31.16,0.0,311.6,100.11
+ORD-2023-1255,2023-12-15,Second Class,Home Office,South,Texas,Technology,Monitors,"Samsung 32""",8,1385.21,0.0,11081.68,2161.43
+ORD-2023-1256,2023-09-09,Same Day,Home Office,East,New Jersey,Technology,Laptops,ThinkPad X1,5,1106.76,0.1,4980.42,905.96
+ORD-2023-1257,2023-07-28,Second Class,Home Office,South,New York,Office Supplies,Pens,Ballpoint Set,5,79.15,0.2,316.6,116.6
+ORD-2023-1258,2023-01-15,Standard Class,Consumer,West,Massachusetts,Technology,Laptops,Dell XPS,1,1381.15,0.1,1243.04,274.31
+ORD-2023-1259,2023-11-22,Same Day,Corporate,East,Colorado,Office Supplies,Paper,Legal Pad,8,60.75,0.0,486.0,132.17
+ORD-2023-1260,2023-05-13,Second Class,Consumer,East,Maryland,Furniture,Chairs,Mesh Chair,4,546.11,0.0,2184.44,357.47
+ORD-2023-1261,2023-09-20,Second Class,Consumer,East,Colorado,Office Supplies,Paper,Graph Paper,1,94.59,0.3,66.21,25.43
+ORD-2023-1262,2023-11-26,First Class,Corporate,North,Ohio,Furniture,Storage,Drawer Unit,8,454.86,0.2,2911.1,332.47
+ORD-2023-1263,2023-09-19,Standard Class,Home Office,North,Tennessee,Office Supplies,Pens,Highlighters,2,35.89,0.0,71.78,18.45
+ORD-2023-1264,2023-12-31,Same Day,Consumer,North,New Jersey,Technology,Laptops,MacBook Pro,3,1095.86,0.0,3287.58,899.85
+ORD-2023-1265,2023-07-27,Second Class,Corporate,South,Missouri,Office Supplies,Paper,Legal Pad,8,53.19,0.0,425.52,153.75
+ORD-2023-1266,2023-10-13,First Class,Consumer,West,Missouri,Furniture,Chairs,Mesh Chair,3,727.71,0.0,2183.13,299.04
+ORD-2023-1267,2023-06-07,First Class,Home Office,South,Massachusetts,Furniture,Bookcases,Floating Shelf,2,703.8,0.2,1126.08,125.46
+ORD-2023-1268,2023-04-10,Standard Class,Corporate,Central,Illinois,Technology,Monitors,"Samsung 32""",3,1488.9,0.1,4020.03,695.09
+ORD-2023-1269,2023-04-03,Standard Class,Corporate,East,California,Furniture,Bookcases,Corner Bookcase,8,628.06,0.0,5024.48,748.96
+ORD-2023-1270,2023-02-15,Same Day,Corporate,West,Tennessee,Office Supplies,Envelopes,Business Envelopes,7,74.41,0.0,520.87,193.01
+ORD-2023-1271,2023-09-29,First Class,Consumer,West,Michigan,Technology,Phones,Samsung Galaxy,3,198.93,0.0,596.79,156.81
+ORD-2023-1272,2023-06-02,Second Class,Home Office,North,New Jersey,Furniture,Bookcases,Cabinet,8,215.67,0.1,1552.82,165.72
+ORD-2023-1273,2023-04-25,First Class,Consumer,West,Texas,Technology,Phones,Samsung Galaxy,7,1320.99,0.0,9246.93,2148.97
+ORD-2023-1274,2023-01-25,Standard Class,Home Office,East,Arizona,Office Supplies,Paper,A4 Ream,8,50.07,0.0,400.56,98.93
+ORD-2023-1275,2023-12-18,First Class,Home Office,East,Colorado,Furniture,Storage,Filing Cabinet,10,381.55,0.2,3052.4,517.96
+ORD-2023-1276,2023-03-02,Second Class,Consumer,North,North Carolina,Technology,Phones,OnePlus 11,9,1461.02,0.0,13149.18,2093.37
+ORD-2023-1277,2023-09-12,Standard Class,Consumer,West,California,Office Supplies,Envelopes,Padded Envelopes,2,68.56,0.0,137.12,52.23
+ORD-2023-1278,2023-09-19,Second Class,Home Office,East,Massachusetts,Office Supplies,Paper,Sticky Notes,5,82.25,0.0,411.25,149.45
+ORD-2023-1279,2023-07-04,Standard Class,Consumer,North,Illinois,Furniture,Chairs,Ergonomic Pro,3,724.06,0.0,2172.18,399.82
+ORD-2023-1280,2023-02-17,Same Day,Corporate,North,Massachusetts,Furniture,Tables,Standing Desk,5,576.73,0.1,2595.29,424.06
+ORD-2023-1281,2023-03-27,Same Day,Consumer,East,Maryland,Technology,Phones,Samsung Galaxy,8,1213.28,0.1,8735.62,2243.74
+ORD-2023-1282,2023-11-10,Standard Class,Corporate,East,Arizona,Office Supplies,Binders,Clip Binder,8,34.85,0.3,195.16,71.49
+ORD-2023-1283,2023-09-26,Standard Class,Home Office,Central,Arizona,Office Supplies,Binders,Folder Pack,4,65.93,0.0,263.72,95.21
+ORD-2023-1284,2023-10-13,Same Day,Home Office,Central,Tennessee,Technology,Phones,Samsung Galaxy,3,158.55,0.0,475.65,76.41
+ORD-2023-1285,2023-04-25,Standard Class,Consumer,Central,Massachusetts,Office Supplies,Envelopes,Business Envelopes,8,86.38,0.1,621.94,165.99
+ORD-2023-1286,2023-09-12,Standard Class,Consumer,East,New York,Technology,Monitors,ViewSonic,10,1446.6,0.2,11572.8,2098.2
+ORD-2023-1287,2023-12-10,Same Day,Consumer,South,New Jersey,Furniture,Bookcases,5-Shelf Bookcase,9,511.96,0.0,4607.64,780.68
+ORD-2023-1288,2023-02-28,First Class,Corporate,East,Michigan,Office Supplies,Binders,3-Ring Binder,9,9.35,0.0,84.15,25.13
+ORD-2023-1289,2023-07-29,Same Day,Consumer,East,Ohio,Furniture,Tables,Conference Table,8,217.22,0.1,1563.98,170.76
+ORD-2023-1290,2023-11-21,Second Class,Home Office,Central,Tennessee,Technology,Monitors,ViewSonic,1,819.03,0.2,655.22,142.67
+ORD-2023-1291,2023-09-18,Same Day,Consumer,West,Colorado,Office Supplies,Binders,Spiral Binder,10,41.54,0.2,332.32,124.57
+ORD-2023-1292,2023-05-08,Second Class,Corporate,North,Illinois,Furniture,Bookcases,Floating Shelf,7,718.23,0.3,3519.33,543.04
+ORD-2023-1293,2023-06-10,First Class,Consumer,Central,Virginia,Office Supplies,Binders,Spiral Binder,3,96.04,0.2,230.5,70.91
+ORD-2023-1294,2023-11-23,Same Day,Home Office,North,Maryland,Office Supplies,Paper,Sticky Notes,10,69.05,0.2,552.4,144.43
+ORD-2023-1295,2023-08-05,Second Class,Corporate,East,Texas,Office Supplies,Paper,A4 Ream,1,20.29,0.0,20.29,6.76
+ORD-2023-1296,2023-03-16,Standard Class,Home Office,East,Virginia,Office Supplies,Pens,Marker Pack,8,75.25,0.0,602.0,206.87
+ORD-2023-1297,2023-10-15,Same Day,Corporate,South,Arizona,Technology,Accessories,Logitech Mouse,6,1450.46,0.0,8702.76,2053.1
+ORD-2023-1298,2023-08-15,Second Class,Home Office,West,Michigan,Office Supplies,Pens,Marker Pack,8,22.76,0.0,182.08,62.33
+ORD-2023-1299,2023-03-03,First Class,Home Office,South,Illinois,Technology,Monitors,"Samsung 32""",3,896.78,0.3,1883.24,523.07
+ORD-2023-1300,2023-01-21,First Class,Corporate,West,New York,Furniture,Chairs,Task Chair,6,769.03,0.2,3691.34,440.54
+ORD-2023-1301,2023-10-06,Second Class,Consumer,Central,New Jersey,Furniture,Chairs,Task Chair,6,237.28,0.2,1138.94,168.26
+ORD-2023-1302,2023-10-15,Second Class,Consumer,East,Texas,Technology,Accessories,Webcam HD,6,602.99,0.0,3617.94,815.16
+ORD-2023-1303,2023-05-25,Standard Class,Corporate,East,Michigan,Office Supplies,Pens,Gel Pens,4,14.12,0.2,45.18,13.82
+ORD-2023-1304,2023-11-17,Second Class,Consumer,East,Missouri,Technology,Laptops,HP Spectre,7,987.51,0.0,6912.57,1086.21
+ORD-2023-1305,2023-06-19,First Class,Consumer,East,Missouri,Technology,Phones,iPhone 14,2,883.7,0.1,1590.66,339.68
+ORD-2023-1306,2023-07-27,Standard Class,Home Office,South,Missouri,Furniture,Chairs,Mesh Chair,1,525.21,0.2,420.17,45.84
+ORD-2023-1307,2023-02-07,First Class,Home Office,North,Colorado,Office Supplies,Paper,Sticky Notes,2,41.23,0.3,57.72,12.44
+ORD-2023-1308,2023-03-22,First Class,Home Office,Central,Illinois,Technology,Laptops,HP Spectre,5,1032.07,0.3,3612.24,865.23
+ORD-2023-1309,2023-01-06,Standard Class,Consumer,Central,Maryland,Office Supplies,Binders,3-Ring Binder,10,13.09,0.0,130.9,45.12
+ORD-2023-1310,2023-06-26,Second Class,Consumer,West,Colorado,Furniture,Tables,Conference Table,5,210.58,0.0,1052.9,191.23
+ORD-2023-1311,2023-10-09,Standard Class,Home Office,South,North Carolina,Office Supplies,Paper,Sticky Notes,2,95.4,0.0,190.8,44.47
+ORD-2023-1312,2023-12-02,First Class,Consumer,West,Tennessee,Technology,Accessories,Logitech Mouse,8,526.1,0.0,4208.8,962.35
+ORD-2023-1313,2023-07-06,Second Class,Corporate,North,Georgia,Furniture,Tables,Standing Desk,7,338.83,0.0,2371.81,436.44
+ORD-2023-1314,2023-08-25,Standard Class,Home Office,South,Pennsylvania,Furniture,Bookcases,Cabinet,10,282.04,0.2,2256.32,276.8
+ORD-2023-1315,2023-11-17,Standard Class,Home Office,East,Maryland,Office Supplies,Paper,A4 Ream,10,91.1,0.2,728.8,187.24
+ORD-2023-1316,2023-10-04,Second Class,Corporate,South,Maryland,Office Supplies,Binders,Folder Pack,5,13.6,0.0,68.0,20.43
+ORD-2023-1317,2023-12-06,Second Class,Corporate,West,Pennsylvania,Office Supplies,Binders,Spiral Binder,10,96.93,0.3,678.51,231.89
+ORD-2023-1318,2023-07-03,First Class,Consumer,East,Virginia,Technology,Monitors,LG UltraWide,4,112.07,0.0,448.28,92.0
+ORD-2023-1319,2023-08-21,First Class,Home Office,East,North Carolina,Technology,Accessories,Logitech Mouse,10,839.31,0.0,8393.1,1943.62
+ORD-2023-1320,2023-02-09,Same Day,Home Office,Central,Virginia,Furniture,Storage,Storage Box,6,427.12,0.2,2050.18,378.02
+ORD-2023-1321,2023-08-14,Second Class,Consumer,West,Pennsylvania,Technology,Phones,Pixel 7,3,575.22,0.0,1725.66,360.2
+ORD-2023-1322,2023-06-19,Second Class,Consumer,East,Arizona,Furniture,Storage,Shelf Unit,1,172.08,0.0,172.08,27.82
+ORD-2023-1323,2023-01-21,Second Class,Corporate,Central,Indiana,Technology,Phones,Samsung Galaxy,7,919.07,0.3,4503.44,1126.28
+ORD-2023-1324,2023-05-26,Second Class,Corporate,East,Georgia,Technology,Monitors,ViewSonic,7,921.22,0.0,6448.54,1523.56
+ORD-2023-1325,2023-09-19,Standard Class,Home Office,North,Georgia,Technology,Accessories,Webcam HD,7,608.92,0.2,3409.95,833.18
+ORD-2023-1326,2023-03-18,Standard Class,Home Office,Central,Missouri,Technology,Laptops,HP Spectre,9,1140.96,0.2,8214.91,1849.88
+ORD-2023-1327,2023-01-01,Same Day,Consumer,South,Georgia,Office Supplies,Envelopes,Padded Envelopes,8,60.96,0.3,341.38,127.48
+ORD-2023-1328,2023-12-23,Same Day,Corporate,Central,Georgia,Technology,Monitors,LG UltraWide,2,460.74,0.0,921.48,142.57
+ORD-2023-1329,2023-01-04,Second Class,Corporate,Central,New Jersey,Office Supplies,Paper,A4 Ream,7,66.9,0.0,468.3,120.37
+ORD-2023-1330,2023-10-02,Same Day,Home Office,South,Ohio,Office Supplies,Pens,Highlighters,7,21.98,0.2,123.09,38.14
+ORD-2023-1331,2023-05-10,Second Class,Home Office,North,Florida,Office Supplies,Pens,Gel Pens,4,20.37,0.0,81.48,24.57
+ORD-2023-1332,2023-06-23,Standard Class,Corporate,Central,New York,Office Supplies,Paper,Legal Pad,3,13.37,0.0,40.11,10.02
+ORD-2023-1333,2023-02-10,First Class,Home Office,Central,Colorado,Technology,Monitors,ViewSonic,1,1421.29,0.1,1279.16,198.8
+ORD-2023-1334,2023-12-03,Second Class,Home Office,Central,Colorado,Furniture,Tables,Standing Desk,3,339.01,0.0,1017.03,114.74
+ORD-2023-1335,2023-05-22,Second Class,Home Office,South,Indiana,Furniture,Storage,Shelf Unit,1,129.4,0.0,129.4,22.04
+ORD-2023-1336,2023-10-14,Second Class,Consumer,Central,Massachusetts,Furniture,Bookcases,Floating Shelf,7,268.0,0.0,1876.0,291.3
+ORD-2023-1337,2023-09-15,First Class,Home Office,North,Massachusetts,Furniture,Chairs,Task Chair,7,634.38,0.1,3996.59,664.81
+ORD-2023-1338,2023-10-28,Same Day,Consumer,East,Georgia,Furniture,Chairs,Task Chair,4,376.95,0.2,1206.24,127.71
+ORD-2023-1339,2023-05-15,First Class,Home Office,West,New York,Furniture,Chairs,Mesh Chair,9,423.12,0.2,3046.46,393.65
+ORD-2023-1340,2023-12-16,Second Class,Home Office,West,North Carolina,Furniture,Tables,Conference Table,4,681.16,0.0,2724.64,324.34
+ORD-2023-1341,2023-02-24,Standard Class,Home Office,East,Tennessee,Technology,Monitors,"Dell 27""",6,949.97,0.2,4559.86,1225.13
+ORD-2023-1342,2023-09-09,Second Class,Consumer,West,Texas,Office Supplies,Pens,Gel Pens,9,56.37,0.2,405.86,110.6
+ORD-2023-1343,2023-12-18,Standard Class,Corporate,West,California,Furniture,Chairs,Mesh Chair,4,152.54,0.0,610.16,74.34
+ORD-2023-1344,2023-05-15,Second Class,Corporate,West,Tennessee,Furniture,Storage,Drawer Unit,7,584.51,0.1,3682.41,479.33
+ORD-2023-1345,2023-04-03,First Class,Home Office,Central,Georgia,Technology,Laptops,Dell XPS,9,676.72,0.3,4263.34,740.71
+ORD-2023-1346,2023-01-05,First Class,Home Office,West,Tennessee,Furniture,Storage,Storage Box,5,698.12,0.0,3490.6,583.45
+ORD-2023-1347,2023-01-31,First Class,Corporate,West,North Carolina,Furniture,Storage,Filing Cabinet,6,481.39,0.0,2888.34,308.43
+ORD-2023-1348,2023-03-04,First Class,Corporate,North,New Jersey,Office Supplies,Binders,Spiral Binder,9,89.52,0.1,725.11,232.37
+ORD-2023-1349,2023-08-26,Same Day,Home Office,West,New York,Technology,Accessories,Webcam HD,2,284.9,0.0,569.8,141.18
+ORD-2023-1350,2023-11-06,Same Day,Home Office,South,Arizona,Furniture,Storage,Drawer Unit,3,96.63,0.3,202.92,25.9
+ORD-2023-1351,2023-12-25,Standard Class,Consumer,East,New York,Technology,Laptops,HP Spectre,8,845.23,0.0,6761.84,1134.09
+ORD-2023-1352,2023-11-13,Second Class,Consumer,West,Michigan,Technology,Monitors,"Samsung 32""",8,958.4,0.0,7667.2,1216.33
+ORD-2023-1353,2023-07-02,Same Day,Home Office,North,Illinois,Furniture,Storage,Drawer Unit,9,510.26,0.3,3214.64,591.35
+ORD-2023-1354,2023-08-11,Second Class,Corporate,Central,New York,Office Supplies,Pens,Highlighters,8,19.79,0.0,158.32,33.25
+ORD-2023-1355,2023-03-11,Same Day,Home Office,North,Tennessee,Furniture,Storage,Filing Cabinet,5,389.91,0.0,1949.55,344.5
+ORD-2023-1356,2023-10-08,Second Class,Corporate,North,Pennsylvania,Technology,Monitors,ViewSonic,7,1251.22,0.3,6130.98,1138.05
+ORD-2023-1357,2023-11-10,Standard Class,Consumer,North,Pennsylvania,Furniture,Bookcases,Cabinet,3,538.56,0.0,1615.68,271.5
+ORD-2023-1358,2023-09-09,Standard Class,Consumer,West,Pennsylvania,Furniture,Chairs,Executive Chair,2,170.03,0.0,340.06,42.83
+ORD-2023-1359,2023-03-19,First Class,Corporate,East,Tennessee,Furniture,Tables,L-Shaped Desk,6,649.83,0.0,3898.98,429.06
+ORD-2023-1360,2023-07-20,First Class,Consumer,East,Washington,Office Supplies,Envelopes,Bubble Mailers,1,28.65,0.1,25.79,6.56
+ORD-2023-1361,2023-01-18,Same Day,Corporate,West,Michigan,Furniture,Chairs,Executive Chair,6,604.33,0.2,2900.78,440.58
+ORD-2023-1362,2023-05-10,Standard Class,Corporate,South,Ohio,Office Supplies,Pens,Marker Pack,2,6.43,0.0,12.86,4.05
+ORD-2023-1363,2023-07-22,Second Class,Home Office,West,Virginia,Technology,Phones,OnePlus 11,2,410.65,0.0,821.3,227.4
+ORD-2023-1364,2023-11-17,Standard Class,Home Office,East,Illinois,Technology,Accessories,Keyboard Pro,8,387.38,0.0,3099.04,806.77
+ORD-2023-1365,2023-08-13,Second Class,Home Office,West,North Carolina,Technology,Monitors,"Samsung 32""",1,753.69,0.3,527.58,115.38
+ORD-2023-1366,2023-10-18,Same Day,Home Office,West,North Carolina,Office Supplies,Pens,Highlighters,10,11.54,0.0,115.4,33.57
+ORD-2023-1367,2023-05-15,Same Day,Home Office,Central,Pennsylvania,Furniture,Storage,Filing Cabinet,1,342.13,0.0,342.13,58.12
+ORD-2023-1368,2023-12-04,Second Class,Home Office,Central,Colorado,Furniture,Tables,Folding Table,5,541.45,0.2,2165.8,355.84
+ORD-2023-1369,2023-01-23,Same Day,Consumer,West,Ohio,Technology,Phones,Samsung Galaxy,2,96.13,0.1,173.03,38.66
+ORD-2023-1370,2023-12-26,Standard Class,Consumer,Central,California,Furniture,Chairs,Task Chair,4,748.45,0.1,2694.42,477.16
+ORD-2023-1371,2023-02-01,Standard Class,Home Office,North,Colorado,Office Supplies,Envelopes,Padded Envelopes,5,84.27,0.0,421.35,160.13
+ORD-2023-1372,2023-09-23,Second Class,Consumer,East,Indiana,Technology,Laptops,HP Spectre,4,876.54,0.2,2804.93,585.68
+ORD-2023-1373,2023-02-24,Second Class,Consumer,Central,Pennsylvania,Furniture,Storage,Shelf Unit,9,323.01,0.2,2325.67,336.92
+ORD-2023-1374,2023-06-30,Same Day,Corporate,North,New Jersey,Office Supplies,Pens,Highlighters,10,40.63,0.2,325.04,122.44
+ORD-2023-1375,2023-05-11,Standard Class,Consumer,North,Michigan,Furniture,Storage,Shelf Unit,10,177.26,0.0,1772.6,234.04
+ORD-2023-1376,2023-04-24,Second Class,Home Office,West,Florida,Furniture,Chairs,Task Chair,1,192.4,0.2,153.92,19.62
+ORD-2023-1377,2023-05-12,Standard Class,Home Office,North,New Jersey,Technology,Monitors,LG UltraWide,8,300.71,0.2,1924.54,504.57
+ORD-2023-1378,2023-02-18,Same Day,Home Office,Central,New York,Office Supplies,Pens,Ballpoint Set,1,88.58,0.1,79.72,22.72
+ORD-2023-1379,2023-03-03,First Class,Consumer,West,Indiana,Office Supplies,Paper,Graph Paper,1,36.05,0.3,25.23,6.3
+ORD-2023-1380,2023-01-26,First Class,Corporate,South,Washington,Furniture,Chairs,Executive Chair,3,139.43,0.0,418.29,64.56
+ORD-2023-1381,2023-05-15,Same Day,Consumer,East,Missouri,Furniture,Storage,Storage Box,4,549.62,0.2,1758.78,342.5
+ORD-2023-1382,2023-09-26,First Class,Corporate,West,Maryland,Technology,Phones,Pixel 7,2,213.17,0.0,426.34,83.71
+ORD-2023-1383,2023-11-01,Same Day,Home Office,East,Colorado,Furniture,Tables,L-Shaped Desk,3,745.43,0.3,1565.4,217.03
+ORD-2023-1384,2023-02-13,Second Class,Home Office,East,Michigan,Office Supplies,Paper,Legal Pad,1,33.99,0.1,30.59,6.55
+ORD-2023-1385,2023-04-18,Same Day,Home Office,Central,Colorado,Technology,Laptops,ThinkPad X1,3,1057.85,0.3,2221.48,496.58
+ORD-2023-1386,2023-05-11,First Class,Home Office,West,Texas,Technology,Accessories,Keyboard Pro,8,999.4,0.0,7995.2,1930.95
+ORD-2023-1387,2023-12-04,Same Day,Home Office,North,Georgia,Technology,Phones,Pixel 7,7,787.38,0.1,4960.49,1331.46
+ORD-2023-1388,2023-09-30,Standard Class,Home Office,East,Texas,Technology,Laptops,HP Spectre,4,1387.29,0.3,3884.41,678.7
+ORD-2023-1389,2023-06-27,First Class,Home Office,North,Texas,Furniture,Bookcases,Corner Bookcase,5,721.09,0.0,3605.45,684.94
+ORD-2023-1390,2023-05-24,Second Class,Home Office,West,New York,Technology,Accessories,Webcam HD,7,805.04,0.3,3944.7,725.91
+ORD-2023-1391,2023-05-04,First Class,Home Office,Central,Massachusetts,Technology,Monitors,"Samsung 32""",9,241.07,0.3,1518.74,394.29
+ORD-2023-1392,2023-03-12,Second Class,Consumer,North,New Jersey,Office Supplies,Binders,Clip Binder,2,16.25,0.0,32.5,11.74
+ORD-2023-1393,2023-03-16,Same Day,Corporate,East,North Carolina,Furniture,Storage,Shelf Unit,3,156.88,0.2,376.51,60.44
+ORD-2023-1394,2023-11-07,Standard Class,Consumer,Central,Virginia,Office Supplies,Binders,Spiral Binder,2,52.72,0.2,84.35,24.83
+ORD-2023-1395,2023-11-29,Second Class,Corporate,North,Pennsylvania,Technology,Monitors,ViewSonic,4,378.1,0.0,1512.4,422.6
+ORD-2023-1396,2023-04-24,Same Day,Corporate,West,New Jersey,Technology,Phones,Samsung Galaxy,8,1337.0,0.2,8556.8,2148.3
+ORD-2023-1397,2023-07-14,Same Day,Corporate,North,Texas,Furniture,Chairs,Ergonomic Pro,4,364.84,0.2,1167.49,163.29
+ORD-2023-1398,2023-11-19,First Class,Corporate,East,Michigan,Technology,Accessories,Webcam HD,8,291.41,0.3,1631.9,362.67
+ORD-2023-1399,2023-03-14,Standard Class,Home Office,South,Pennsylvania,Office Supplies,Envelopes,Letter Envelopes,10,17.85,0.1,160.65,43.09
+ORD-2023-1400,2023-01-13,First Class,Consumer,West,New Jersey,Furniture,Tables,Folding Table,3,168.95,0.1,456.16,73.93
+ORD-2023-1401,2023-02-13,Same Day,Corporate,Central,Texas,Office Supplies,Envelopes,Bubble Mailers,3,67.66,0.0,202.98,48.55
+ORD-2023-1402,2023-03-16,First Class,Corporate,West,Massachusetts,Office Supplies,Paper,Graph Paper,5,17.5,0.0,87.5,18.43
+ORD-2023-1403,2023-05-10,Standard Class,Home Office,East,Colorado,Furniture,Storage,Shelf Unit,8,503.98,0.1,3628.66,525.32
+ORD-2023-1404,2023-11-04,Second Class,Home Office,Central,Texas,Technology,Laptops,ThinkPad X1,3,264.97,0.0,794.91,192.4
+ORD-2023-1405,2023-11-05,Same Day,Consumer,North,Pennsylvania,Furniture,Chairs,Ergonomic Pro,3,519.98,0.2,1247.95,195.31
+ORD-2023-1406,2023-10-15,First Class,Consumer,West,New Jersey,Furniture,Bookcases,5-Shelf Bookcase,6,670.59,0.2,3218.83,356.79
+ORD-2023-1407,2023-08-30,Same Day,Home Office,West,Indiana,Technology,Accessories,USB Hub,4,1058.95,0.3,2965.06,839.92
+ORD-2023-1408,2023-09-28,First Class,Home Office,East,North Carolina,Furniture,Bookcases,Cabinet,9,528.74,0.2,3806.93,592.5
+ORD-2023-1409,2023-09-24,First Class,Home Office,South,Ohio,Furniture,Tables,Conference Table,1,414.72,0.3,290.3,52.64
+ORD-2023-1410,2023-11-12,Second Class,Corporate,South,California,Furniture,Chairs,Task Chair,4,263.18,0.0,1052.72,158.54
+ORD-2023-1411,2023-06-15,Standard Class,Corporate,East,Pennsylvania,Technology,Accessories,USB Hub,4,529.25,0.1,1905.3,493.93
+ORD-2023-1412,2023-11-27,First Class,Home Office,West,Massachusetts,Furniture,Tables,Folding Table,7,120.34,0.2,673.9,114.73
+ORD-2023-1413,2023-06-11,First Class,Home Office,Central,Virginia,Office Supplies,Paper,Legal Pad,2,7.96,0.1,14.33,4.63
+ORD-2023-1414,2023-03-26,Standard Class,Home Office,Central,Michigan,Office Supplies,Envelopes,Bubble Mailers,6,13.25,0.0,79.5,22.01
+ORD-2023-1415,2023-06-04,First Class,Consumer,West,Texas,Office Supplies,Pens,Marker Pack,4,7.37,0.1,26.53,9.89
+ORD-2023-1416,2023-03-20,Second Class,Corporate,West,Florida,Furniture,Storage,Drawer Unit,9,175.56,0.1,1422.04,198.92
+ORD-2023-1417,2023-09-25,Standard Class,Home Office,East,New Jersey,Technology,Accessories,Logitech Mouse,8,1339.32,0.3,7500.19,1464.39
+ORD-2023-1418,2023-10-23,Second Class,Consumer,North,Michigan,Office Supplies,Binders,Folder Pack,5,68.76,0.0,343.8,81.44
+ORD-2023-1419,2023-05-21,First Class,Home Office,East,Missouri,Technology,Phones,Samsung Galaxy,6,443.03,0.2,2126.54,396.21
+ORD-2023-1420,2023-02-06,Second Class,Consumer,North,California,Office Supplies,Pens,Gel Pens,8,41.44,0.0,331.52,95.07
+ORD-2023-1421,2023-04-02,First Class,Corporate,Central,Ohio,Office Supplies,Envelopes,Padded Envelopes,9,77.62,0.2,558.86,130.62
+ORD-2023-1422,2023-12-24,Same Day,Home Office,South,Tennessee,Technology,Monitors,"Samsung 32""",4,1423.8,0.0,5695.2,1563.32
+ORD-2023-1423,2023-07-20,Same Day,Corporate,West,California,Office Supplies,Pens,Highlighters,2,48.82,0.0,97.64,25.47
+ORD-2023-1424,2023-06-28,Standard Class,Corporate,Central,New Jersey,Office Supplies,Binders,3-Ring Binder,9,55.61,0.1,450.44,142.47
+ORD-2023-1425,2023-05-03,Standard Class,Corporate,Central,New Jersey,Technology,Laptops,HP Spectre,4,1230.18,0.1,4428.65,1013.59
+ORD-2023-1426,2023-06-25,Standard Class,Home Office,Central,Maryland,Office Supplies,Binders,Spiral Binder,8,35.91,0.0,287.28,102.84
+ORD-2023-1427,2023-04-01,Same Day,Home Office,North,New Jersey,Furniture,Chairs,Ergonomic Pro,8,124.27,0.0,994.16,183.77
+ORD-2023-1428,2023-11-22,First Class,Home Office,East,Washington,Technology,Laptops,HP Spectre,10,888.0,0.0,8880.0,1718.86
+ORD-2023-1429,2023-12-14,Standard Class,Home Office,North,Colorado,Furniture,Bookcases,5-Shelf Bookcase,9,171.84,0.0,1546.56,287.81
+ORD-2023-1430,2023-01-28,Standard Class,Corporate,East,Georgia,Office Supplies,Pens,Ballpoint Set,7,35.22,0.1,221.89,62.81
+ORD-2023-1431,2023-08-11,Second Class,Consumer,Central,Missouri,Technology,Laptops,HP Spectre,7,1272.83,0.0,8909.81,2545.21
+ORD-2023-1432,2023-12-10,Standard Class,Home Office,West,Illinois,Technology,Phones,iPhone 14,8,1003.99,0.0,8031.92,1917.83
+ORD-2023-1433,2023-08-01,Same Day,Corporate,South,Missouri,Office Supplies,Envelopes,Bubble Mailers,8,45.35,0.0,362.8,113.93
+ORD-2023-1434,2023-05-02,Standard Class,Consumer,Central,Maryland,Furniture,Storage,Drawer Unit,8,161.48,0.3,904.29,101.47
+ORD-2023-1435,2023-09-27,Same Day,Consumer,North,New York,Furniture,Chairs,Ergonomic Pro,9,305.0,0.0,2745.0,420.4
+ORD-2023-1436,2023-01-06,First Class,Corporate,South,Michigan,Furniture,Storage,Drawer Unit,5,580.44,0.0,2902.2,494.61
+ORD-2023-1437,2023-10-16,Standard Class,Home Office,North,Michigan,Technology,Monitors,LG UltraWide,10,89.58,0.0,895.8,238.63
+ORD-2023-1438,2023-05-23,Standard Class,Corporate,North,Florida,Technology,Accessories,USB Hub,10,303.19,0.1,2728.71,553.41
+ORD-2023-1439,2023-03-31,Standard Class,Consumer,North,New Jersey,Office Supplies,Binders,Clip Binder,2,83.06,0.1,149.51,51.66
+ORD-2023-1440,2023-07-31,First Class,Consumer,South,Texas,Technology,Monitors,LG UltraWide,5,1145.45,0.1,5154.53,1117.82
+ORD-2023-1441,2023-09-01,First Class,Corporate,Central,Illinois,Technology,Monitors,ViewSonic,9,1311.9,0.1,10626.39,2172.29
+ORD-2023-1442,2023-06-11,First Class,Home Office,Central,Arizona,Office Supplies,Paper,A4 Ream,10,36.82,0.0,368.2,130.5
+ORD-2023-1443,2023-05-11,Second Class,Home Office,Central,Indiana,Furniture,Storage,Storage Box,6,795.11,0.0,4770.66,789.79
+ORD-2023-1444,2023-02-04,Same Day,Home Office,East,Virginia,Furniture,Chairs,Ergonomic Pro,4,261.37,0.2,836.38,94.74
+ORD-2023-1445,2023-11-01,Second Class,Consumer,West,Washington,Office Supplies,Paper,A4 Ream,10,15.53,0.0,155.3,39.69
+ORD-2023-1446,2023-08-28,First Class,Corporate,East,North Carolina,Office Supplies,Envelopes,Padded Envelopes,3,10.93,0.1,29.51,7.96
+ORD-2023-1447,2023-01-31,Same Day,Consumer,North,Ohio,Furniture,Tables,Folding Table,10,544.75,0.2,4358.0,759.09
+ORD-2023-1448,2023-04-22,First Class,Home Office,Central,Florida,Office Supplies,Paper,Graph Paper,1,28.81,0.1,25.93,5.53
+ORD-2023-1449,2023-09-12,Same Day,Home Office,West,North Carolina,Office Supplies,Paper,A4 Ream,3,59.59,0.2,143.02,48.25
+ORD-2023-1450,2023-09-09,Second Class,Home Office,South,California,Furniture,Storage,Filing Cabinet,7,668.94,0.2,3746.06,573.81
+ORD-2023-1451,2023-07-03,Standard Class,Consumer,North,Virginia,Office Supplies,Pens,Gel Pens,9,84.91,0.0,764.19,249.59
+ORD-2023-1452,2023-04-01,Same Day,Corporate,Central,Florida,Technology,Monitors,LG UltraWide,6,755.43,0.0,4532.58,781.75
+ORD-2023-1453,2023-04-09,Standard Class,Corporate,East,Missouri,Office Supplies,Binders,Clip Binder,5,82.12,0.0,410.6,88.96
+ORD-2023-1454,2023-01-29,Second Class,Consumer,North,Indiana,Office Supplies,Paper,Graph Paper,8,55.97,0.3,313.43,98.51
+ORD-2023-1455,2023-02-06,Standard Class,Home Office,East,Tennessee,Office Supplies,Binders,Clip Binder,10,17.4,0.0,174.0,56.35
+ORD-2023-1456,2023-06-07,Standard Class,Consumer,East,Tennessee,Furniture,Tables,Standing Desk,10,238.81,0.1,2149.29,290.93
+ORD-2023-1457,2023-12-14,Second Class,Corporate,South,Texas,Furniture,Chairs,Executive Chair,10,125.52,0.1,1129.68,135.7
+ORD-2023-1458,2023-07-09,Standard Class,Home Office,Central,Illinois,Technology,Monitors,LG UltraWide,2,1197.03,0.0,2394.06,373.62
+ORD-2023-1459,2023-09-07,First Class,Consumer,East,Arizona,Technology,Phones,Samsung Galaxy,8,1053.92,0.2,6745.09,1439.78
+ORD-2023-1460,2023-05-03,Same Day,Home Office,West,Colorado,Office Supplies,Paper,Legal Pad,2,38.05,0.0,76.1,23.62
+ORD-2023-1461,2023-04-09,Second Class,Home Office,East,Massachusetts,Office Supplies,Paper,Sticky Notes,4,80.68,0.3,225.9,81.75
+ORD-2023-1462,2023-08-31,First Class,Consumer,South,Michigan,Technology,Laptops,Dell XPS,4,680.27,0.1,2448.97,391.14
+ORD-2023-1463,2023-01-27,Standard Class,Corporate,Central,New York,Technology,Laptops,Dell XPS,4,1096.03,0.0,4384.12,1107.5
+ORD-2023-1464,2023-06-16,Second Class,Consumer,West,Arizona,Technology,Accessories,Keyboard Pro,4,594.52,0.1,2140.27,344.95
+ORD-2023-1465,2023-08-12,First Class,Corporate,West,Illinois,Technology,Monitors,LG UltraWide,8,1093.74,0.0,8749.92,1735.44
+ORD-2023-1466,2023-01-17,Same Day,Consumer,Central,Massachusetts,Technology,Accessories,Keyboard Pro,7,298.24,0.2,1670.14,291.77
+ORD-2023-1467,2023-11-23,Same Day,Corporate,Central,Ohio,Technology,Laptops,Dell XPS,10,736.56,0.1,6629.04,1665.05
+ORD-2023-1468,2023-05-07,Second Class,Home Office,West,Maryland,Furniture,Storage,Storage Box,1,111.84,0.3,78.29,13.64
+ORD-2023-1469,2023-01-18,Standard Class,Home Office,South,Massachusetts,Office Supplies,Envelopes,Business Envelopes,8,6.18,0.3,34.61,9.8
+ORD-2023-1470,2023-04-22,Standard Class,Home Office,West,California,Furniture,Bookcases,Corner Bookcase,8,196.5,0.2,1257.6,216.63
+ORD-2023-1471,2023-01-13,First Class,Consumer,South,Massachusetts,Furniture,Tables,Folding Table,1,130.9,0.0,130.9,20.0
+ORD-2023-1472,2023-06-01,First Class,Home Office,South,Texas,Furniture,Tables,Standing Desk,9,565.75,0.0,5091.75,710.13
+ORD-2023-1473,2023-08-27,Standard Class,Consumer,Central,Missouri,Technology,Accessories,USB Hub,4,250.69,0.3,701.93,152.43
+ORD-2023-1474,2023-10-25,First Class,Corporate,West,Indiana,Office Supplies,Binders,Folder Pack,7,37.8,0.1,238.14,71.5
+ORD-2023-1475,2023-03-04,First Class,Home Office,South,New York,Office Supplies,Pens,Gel Pens,4,12.62,0.0,50.48,13.22
+ORD-2023-1476,2023-02-09,Second Class,Home Office,East,Tennessee,Technology,Accessories,Logitech Mouse,3,1318.74,0.0,3956.22,826.78
+ORD-2023-1477,2023-12-16,Same Day,Corporate,Central,California,Technology,Monitors,"Samsung 32""",5,324.14,0.2,1296.56,310.0
+ORD-2023-1478,2023-07-30,Same Day,Home Office,Central,Massachusetts,Furniture,Bookcases,Cabinet,5,726.76,0.0,3633.8,455.72
+ORD-2023-1479,2023-07-10,Same Day,Corporate,North,Pennsylvania,Technology,Laptops,ThinkPad X1,10,1389.99,0.0,13899.9,3680.58
+ORD-2023-1480,2023-12-21,First Class,Consumer,West,Maryland,Technology,Laptops,Dell XPS,3,689.29,0.3,1447.51,229.54
+ORD-2023-1481,2023-06-12,Second Class,Home Office,North,Missouri,Technology,Accessories,Webcam HD,5,226.16,0.0,1130.8,315.62
+ORD-2023-1482,2023-06-13,First Class,Corporate,West,Maryland,Technology,Accessories,USB Hub,3,1209.39,0.0,3628.17,888.78
+ORD-2023-1483,2023-09-03,Same Day,Consumer,East,Colorado,Technology,Phones,Pixel 7,4,696.66,0.3,1950.65,350.65
+ORD-2023-1484,2023-09-27,Same Day,Consumer,West,New York,Furniture,Tables,Standing Desk,9,433.14,0.2,3118.61,592.24
+ORD-2023-1485,2023-12-08,Same Day,Corporate,North,Virginia,Furniture,Tables,Folding Table,1,332.98,0.2,266.38,30.07
+ORD-2023-1486,2023-08-16,Same Day,Home Office,South,Arizona,Furniture,Bookcases,Corner Bookcase,3,510.51,0.0,1531.53,226.23
+ORD-2023-1487,2023-09-26,Same Day,Consumer,North,North Carolina,Technology,Monitors,"Dell 27""",7,303.59,0.0,2125.13,383.17
+ORD-2023-1488,2023-07-15,First Class,Corporate,North,Tennessee,Office Supplies,Envelopes,Letter Envelopes,9,80.17,0.0,721.53,185.64
+ORD-2023-1489,2023-11-24,Same Day,Consumer,South,Georgia,Technology,Accessories,Webcam HD,1,223.06,0.0,223.06,51.98
+ORD-2023-1490,2023-07-05,Same Day,Home Office,Central,Florida,Furniture,Storage,Drawer Unit,6,494.19,0.0,2965.14,466.56
+ORD-2023-1491,2023-03-16,Standard Class,Consumer,North,North Carolina,Furniture,Tables,L-Shaped Desk,6,736.72,0.0,4420.32,580.17
+ORD-2023-1492,2023-11-24,Second Class,Consumer,East,Missouri,Office Supplies,Binders,Spiral Binder,6,70.07,0.0,420.42,108.83
+ORD-2023-1493,2023-12-24,Second Class,Consumer,North,Indiana,Technology,Accessories,Keyboard Pro,5,590.87,0.0,2954.35,494.91
+ORD-2023-1494,2023-03-21,Same Day,Corporate,Central,New York,Technology,Laptops,Dell XPS,2,1237.32,0.0,2474.64,606.83
+ORD-2023-1495,2023-03-13,First Class,Home Office,South,California,Office Supplies,Pens,Marker Pack,2,18.52,0.0,37.04,9.83
+ORD-2023-1496,2023-04-18,Standard Class,Consumer,West,Tennessee,Technology,Monitors,"Dell 27""",7,111.65,0.2,625.24,145.24
+ORD-2023-1497,2023-08-29,Standard Class,Corporate,East,Florida,Furniture,Chairs,Ergonomic Pro,2,227.89,0.0,455.78,75.37
+ORD-2023-1498,2023-01-15,Second Class,Corporate,East,Indiana,Technology,Accessories,USB Hub,10,400.64,0.2,3205.12,816.5
+ORD-2023-1499,2023-09-28,Standard Class,Consumer,West,Florida,Office Supplies,Binders,Folder Pack,4,50.1,0.3,140.28,44.34
+ORD-2023-1500,2023-08-14,Second Class,Corporate,East,Indiana,Technology,Accessories,Webcam HD,4,640.99,0.1,2307.56,388.97
+ORD-2023-1501,2023-03-11,First Class,Consumer,South,Tennessee,Furniture,Bookcases,5-Shelf Bookcase,2,409.0,0.3,572.6,110.43
+ORD-2023-1502,2023-08-16,Second Class,Corporate,West,New York,Office Supplies,Envelopes,Padded Envelopes,8,6.21,0.3,34.78,10.38
+ORD-2023-1503,2023-02-23,Same Day,Consumer,South,Washington,Furniture,Chairs,Ergonomic Pro,10,613.83,0.0,6138.3,680.27
+ORD-2023-1504,2023-04-12,Same Day,Consumer,North,Tennessee,Technology,Monitors,"Dell 27""",5,1158.98,0.3,4056.43,1129.74
+ORD-2023-1505,2023-07-02,First Class,Home Office,South,Illinois,Office Supplies,Envelopes,Business Envelopes,8,52.24,0.3,292.54,111.06
+ORD-2023-1506,2023-01-16,Standard Class,Corporate,East,Pennsylvania,Office Supplies,Paper,A4 Ream,7,33.76,0.2,189.06,42.98
+ORD-2023-1507,2023-02-09,Same Day,Corporate,Central,Tennessee,Furniture,Storage,Storage Box,9,327.4,0.2,2357.28,251.26
+ORD-2023-1508,2023-01-17,Same Day,Corporate,South,Massachusetts,Technology,Monitors,ViewSonic,8,102.17,0.0,817.36,221.33
+ORD-2023-1509,2023-03-26,Same Day,Home Office,South,Tennessee,Furniture,Tables,L-Shaped Desk,2,433.2,0.2,693.12,108.47
+ORD-2023-1510,2023-09-01,Same Day,Corporate,Central,Maryland,Technology,Phones,OnePlus 11,7,944.56,0.0,6611.92,1071.84
+ORD-2023-1511,2023-10-30,Standard Class,Home Office,East,New Jersey,Technology,Accessories,USB Hub,7,191.16,0.0,1338.12,216.04
+ORD-2023-1512,2023-05-06,Standard Class,Home Office,West,Michigan,Technology,Accessories,Logitech Mouse,2,539.51,0.1,971.12,233.87
+ORD-2023-1513,2023-08-05,Same Day,Consumer,Central,Maryland,Office Supplies,Envelopes,Padded Envelopes,1,42.08,0.2,33.66,7.66
+ORD-2023-1514,2023-09-08,First Class,Corporate,East,Pennsylvania,Office Supplies,Binders,Folder Pack,10,24.17,0.3,169.19,61.33
+ORD-2023-1515,2023-02-08,First Class,Consumer,Central,Maryland,Technology,Accessories,USB Hub,7,1216.67,0.3,5961.68,1582.42
+ORD-2023-1516,2023-02-18,Same Day,Home Office,Central,Arizona,Furniture,Bookcases,5-Shelf Bookcase,4,135.2,0.2,432.64,76.74
+ORD-2023-1517,2023-08-10,First Class,Corporate,Central,Colorado,Furniture,Tables,Folding Table,9,629.68,0.0,5667.12,915.27
+ORD-2023-1518,2023-09-22,Same Day,Home Office,West,North Carolina,Office Supplies,Envelopes,Bubble Mailers,9,91.15,0.2,656.28,223.65
+ORD-2023-1519,2023-01-31,Second Class,Consumer,Central,Illinois,Technology,Accessories,Webcam HD,5,1273.98,0.0,6369.9,1513.99
+ORD-2023-1520,2023-07-31,Second Class,Home Office,North,Washington,Furniture,Tables,L-Shaped Desk,4,218.18,0.0,872.72,128.09
+ORD-2023-1521,2023-10-14,First Class,Consumer,South,Illinois,Furniture,Chairs,Executive Chair,1,658.55,0.0,658.55,107.33
+ORD-2023-1522,2023-01-22,First Class,Corporate,South,New York,Technology,Phones,iPhone 14,7,1350.32,0.1,8507.02,2369.18
+ORD-2023-1523,2023-03-13,Standard Class,Corporate,West,Georgia,Technology,Phones,Pixel 7,10,227.3,0.2,1818.4,456.99
+ORD-2023-1524,2023-05-01,Second Class,Consumer,South,North Carolina,Technology,Laptops,Dell XPS,8,642.14,0.2,4109.7,836.16
+ORD-2023-1525,2023-02-27,Second Class,Home Office,North,North Carolina,Office Supplies,Envelopes,Business Envelopes,3,83.03,0.0,249.09,81.25
+ORD-2023-1526,2023-11-07,Same Day,Corporate,East,Michigan,Office Supplies,Paper,Legal Pad,6,55.82,0.0,334.92,122.04
+ORD-2023-1527,2023-07-18,Second Class,Consumer,East,Michigan,Furniture,Bookcases,Floating Shelf,4,195.36,0.0,781.44,143.9
+ORD-2023-1528,2023-11-26,Same Day,Corporate,South,Arizona,Technology,Accessories,Logitech Mouse,6,1090.21,0.0,6541.26,1610.46
+ORD-2023-1529,2023-09-17,Standard Class,Corporate,East,Texas,Furniture,Storage,Drawer Unit,3,649.53,0.1,1753.73,215.72
+ORD-2023-1530,2023-06-06,Second Class,Consumer,North,Indiana,Office Supplies,Paper,A4 Ream,3,80.3,0.0,240.9,70.17
+ORD-2023-1531,2023-03-10,Standard Class,Consumer,North,Arizona,Technology,Accessories,USB Hub,6,313.74,0.2,1505.95,276.54
+ORD-2023-1532,2023-01-12,Second Class,Corporate,Central,North Carolina,Office Supplies,Binders,3-Ring Binder,3,62.04,0.0,186.12,42.07
+ORD-2023-1533,2023-07-08,Same Day,Home Office,West,Massachusetts,Office Supplies,Paper,A4 Ream,8,23.1,0.0,184.8,48.39
+ORD-2023-1534,2023-09-11,Second Class,Home Office,South,Michigan,Technology,Monitors,LG UltraWide,4,656.58,0.0,2626.32,742.85
+ORD-2023-1535,2023-05-01,Same Day,Home Office,Central,New York,Furniture,Tables,L-Shaped Desk,1,707.44,0.1,636.7,106.21
+ORD-2023-1536,2023-07-16,Standard Class,Consumer,South,Texas,Office Supplies,Pens,Ballpoint Set,6,38.66,0.2,185.57,70.35
+ORD-2023-1537,2023-11-03,Same Day,Corporate,East,Virginia,Technology,Accessories,Webcam HD,3,1453.68,0.0,4361.04,769.39
+ORD-2023-1538,2023-09-10,Same Day,Corporate,North,Illinois,Furniture,Tables,Standing Desk,5,111.8,0.0,559.0,96.32
+ORD-2023-1539,2023-08-09,Second Class,Corporate,North,New Jersey,Furniture,Bookcases,Floating Shelf,8,188.91,0.3,1057.9,171.7
+ORD-2023-1540,2023-08-14,Second Class,Consumer,East,Texas,Technology,Laptops,Dell XPS,8,427.32,0.1,3076.7,490.38
+ORD-2023-1541,2023-07-02,Second Class,Consumer,Central,Florida,Furniture,Storage,Shelf Unit,6,705.08,0.0,4230.48,729.73
+ORD-2023-1542,2023-05-20,Second Class,Home Office,Central,Arizona,Office Supplies,Binders,3-Ring Binder,2,13.96,0.0,27.92,5.99
+ORD-2023-1543,2023-12-15,Second Class,Corporate,East,California,Furniture,Bookcases,5-Shelf Bookcase,2,589.55,0.3,825.37,157.62
+ORD-2023-1544,2023-11-01,Second Class,Corporate,East,Ohio,Furniture,Chairs,Mesh Chair,1,283.73,0.3,198.61,22.12
+ORD-2023-1545,2023-11-05,Second Class,Consumer,South,Washington,Technology,Monitors,"Samsung 32""",2,79.74,0.1,143.53,27.5
+ORD-2023-1546,2023-12-01,First Class,Corporate,West,Colorado,Technology,Accessories,Webcam HD,3,570.61,0.0,1711.83,374.26
+ORD-2023-1547,2023-07-18,First Class,Corporate,South,Colorado,Furniture,Storage,Filing Cabinet,3,386.73,0.0,1160.19,223.45
+ORD-2023-1548,2023-12-13,Standard Class,Home Office,West,Michigan,Office Supplies,Binders,Clip Binder,8,50.37,0.0,402.96,156.01
+ORD-2023-1549,2023-12-17,Standard Class,Home Office,North,Missouri,Technology,Monitors,"Samsung 32""",2,1380.09,0.1,2484.16,413.54
+ORD-2023-1550,2023-12-05,Standard Class,Home Office,Central,Indiana,Furniture,Bookcases,Floating Shelf,1,556.34,0.0,556.34,100.62
+ORD-2023-1551,2023-01-24,Same Day,Home Office,East,Massachusetts,Furniture,Bookcases,Floating Shelf,10,325.76,0.0,3257.6,403.93
+ORD-2023-1552,2023-02-10,Standard Class,Home Office,Central,California,Furniture,Chairs,Mesh Chair,7,203.65,0.3,997.88,141.16
+ORD-2023-1553,2023-12-03,First Class,Home Office,Central,Washington,Office Supplies,Envelopes,Padded Envelopes,5,23.13,0.0,115.65,38.78
+ORD-2023-1554,2023-04-07,Second Class,Home Office,East,Arizona,Technology,Monitors,LG UltraWide,9,326.83,0.1,2647.32,555.11
+ORD-2023-1555,2023-03-01,Standard Class,Corporate,West,Massachusetts,Technology,Monitors,ViewSonic,10,401.81,0.1,3616.29,581.22
+ORD-2023-1556,2023-01-05,First Class,Corporate,East,Texas,Office Supplies,Envelopes,Business Envelopes,8,73.84,0.3,413.5,154.2
+ORD-2023-1557,2023-09-07,First Class,Corporate,West,Missouri,Office Supplies,Paper,A4 Ream,2,89.47,0.0,178.94,53.51
+ORD-2023-1558,2023-11-27,First Class,Consumer,North,Ohio,Furniture,Storage,Filing Cabinet,8,247.11,0.3,1383.82,187.54
+ORD-2023-1559,2023-11-05,First Class,Corporate,South,Tennessee,Technology,Accessories,Webcam HD,3,951.67,0.3,1998.51,435.16
+ORD-2023-1560,2023-03-30,Same Day,Corporate,West,Michigan,Technology,Monitors,"Dell 27""",4,353.68,0.0,1414.72,284.54
+ORD-2023-1561,2023-03-23,Same Day,Corporate,West,Florida,Office Supplies,Paper,A4 Ream,10,51.2,0.0,512.0,179.86
+ORD-2023-1562,2023-01-24,Standard Class,Home Office,Central,Massachusetts,Furniture,Tables,Standing Desk,8,624.15,0.2,3994.56,638.61
+ORD-2023-1563,2023-02-22,Standard Class,Home Office,Central,Ohio,Technology,Phones,Samsung Galaxy,6,277.7,0.2,1332.96,292.97
+ORD-2023-1564,2023-02-20,Standard Class,Consumer,West,Ohio,Office Supplies,Pens,Highlighters,8,5.63,0.1,40.54,11.0
+ORD-2023-1565,2023-09-16,Same Day,Home Office,West,Virginia,Technology,Accessories,USB Hub,4,269.84,0.0,1079.36,185.88
+ORD-2023-1566,2023-08-08,Same Day,Consumer,South,Illinois,Furniture,Storage,Drawer Unit,1,452.49,0.0,452.49,60.33
+ORD-2023-1567,2023-03-26,Second Class,Home Office,South,Maryland,Technology,Monitors,"Dell 27""",1,1467.71,0.2,1174.17,331.58
+ORD-2023-1568,2023-08-03,Standard Class,Corporate,South,North Carolina,Office Supplies,Pens,Highlighters,9,43.37,0.3,273.23,67.47
+ORD-2023-1569,2023-10-06,Same Day,Home Office,Central,Ohio,Office Supplies,Envelopes,Padded Envelopes,5,42.05,0.3,147.17,50.51
+ORD-2023-1570,2023-03-06,First Class,Consumer,Central,Indiana,Office Supplies,Pens,Marker Pack,6,7.65,0.2,36.72,11.63
+ORD-2023-1571,2023-05-04,Standard Class,Home Office,North,Virginia,Office Supplies,Envelopes,Letter Envelopes,5,9.53,0.3,33.35,12.65
+ORD-2023-1572,2023-08-18,Second Class,Corporate,North,Maryland,Office Supplies,Paper,Graph Paper,10,68.22,0.2,545.76,137.58
+ORD-2023-1573,2023-06-03,Second Class,Home Office,North,Florida,Office Supplies,Binders,Clip Binder,6,78.96,0.1,426.38,97.06
+ORD-2023-1574,2023-12-31,Same Day,Consumer,South,Illinois,Furniture,Chairs,Ergonomic Pro,8,136.21,0.1,980.71,154.89
+ORD-2023-1575,2023-09-23,Same Day,Corporate,South,Arizona,Furniture,Storage,Shelf Unit,3,171.53,0.0,514.59,98.86
+ORD-2023-1576,2023-09-20,Standard Class,Corporate,Central,Pennsylvania,Technology,Laptops,HP Spectre,9,585.53,0.1,4742.79,799.47
+ORD-2023-1577,2023-07-09,First Class,Consumer,Central,Michigan,Furniture,Chairs,Executive Chair,6,429.87,0.0,2579.22,452.76
+ORD-2023-1578,2023-08-04,Same Day,Consumer,East,California,Furniture,Bookcases,Corner Bookcase,2,128.65,0.1,231.57,36.26
+ORD-2023-1579,2023-10-17,Second Class,Home Office,South,Illinois,Furniture,Storage,Shelf Unit,9,628.41,0.0,5655.69,1034.83
+ORD-2023-1580,2023-06-16,Same Day,Consumer,East,New Jersey,Office Supplies,Envelopes,Business Envelopes,9,47.09,0.0,423.81,138.27
+ORD-2023-1581,2023-03-26,Standard Class,Home Office,East,Ohio,Office Supplies,Pens,Ballpoint Set,10,95.94,0.2,767.52,187.34
+ORD-2023-1582,2023-09-01,First Class,Consumer,Central,Ohio,Technology,Phones,Samsung Galaxy,4,1253.05,0.0,5012.2,1305.75
+ORD-2023-1583,2023-11-07,First Class,Consumer,North,Arizona,Furniture,Chairs,Mesh Chair,3,698.95,0.0,2096.85,237.35
+ORD-2023-1584,2023-02-20,First Class,Consumer,Central,New York,Technology,Accessories,Keyboard Pro,3,494.85,0.2,1187.64,333.57
+ORD-2023-1585,2023-04-03,Standard Class,Corporate,East,New Jersey,Office Supplies,Paper,Sticky Notes,3,40.67,0.0,122.01,26.76
+ORD-2023-1586,2023-05-03,Same Day,Home Office,Central,Florida,Office Supplies,Binders,Clip Binder,5,43.67,0.1,196.52,42.29
+ORD-2023-1587,2023-11-21,Second Class,Consumer,West,Michigan,Technology,Accessories,Logitech Mouse,10,639.78,0.0,6397.8,1646.41
+ORD-2023-1588,2023-03-14,Same Day,Home Office,North,Missouri,Office Supplies,Binders,Spiral Binder,8,96.31,0.2,616.38,161.53
+ORD-2023-1589,2023-03-27,First Class,Home Office,East,Washington,Technology,Monitors,"Samsung 32""",6,1271.54,0.0,7629.24,1220.71
+ORD-2023-1590,2023-10-01,Standard Class,Corporate,Central,Illinois,Technology,Accessories,Logitech Mouse,9,1498.29,0.2,10787.69,3024.64
+ORD-2023-1591,2023-06-12,Second Class,Corporate,North,New Jersey,Office Supplies,Pens,Gel Pens,6,36.2,0.3,152.04,35.59
+ORD-2023-1592,2023-01-02,Second Class,Home Office,Central,Arizona,Furniture,Chairs,Ergonomic Pro,9,586.38,0.2,4221.94,474.14
+ORD-2023-1593,2023-11-29,Standard Class,Home Office,East,Virginia,Office Supplies,Paper,Graph Paper,7,21.83,0.3,106.97,41.41
+ORD-2023-1594,2023-03-05,Second Class,Consumer,South,California,Furniture,Tables,Folding Table,5,590.62,0.2,2362.48,381.0
+ORD-2023-1595,2023-04-24,Same Day,Corporate,West,Colorado,Furniture,Bookcases,5-Shelf Bookcase,4,788.67,0.0,3154.68,578.23
+ORD-2023-1596,2023-10-19,Second Class,Home Office,Central,New York,Furniture,Tables,Conference Table,10,126.84,0.2,1014.72,184.67
+ORD-2023-1597,2023-09-25,Same Day,Home Office,North,California,Technology,Phones,Pixel 7,7,979.4,0.0,6855.8,1447.23
+ORD-2023-1598,2023-07-28,Standard Class,Corporate,North,Georgia,Technology,Monitors,ViewSonic,1,453.0,0.0,453.0,93.19
+ORD-2023-1599,2023-06-21,Same Day,Home Office,East,New York,Office Supplies,Paper,Legal Pad,4,10.97,0.3,30.72,6.99
+ORD-2023-1600,2023-09-03,Standard Class,Consumer,South,Tennessee,Technology,Accessories,USB Hub,4,1440.26,0.2,4608.83,1192.87
+ORD-2023-1601,2023-02-07,Same Day,Home Office,Central,Maryland,Office Supplies,Envelopes,Letter Envelopes,2,8.17,0.0,16.34,6.05
+ORD-2023-1602,2023-12-22,First Class,Consumer,East,Colorado,Technology,Phones,OnePlus 11,7,145.4,0.0,1017.8,270.93
+ORD-2023-1603,2023-07-25,Standard Class,Home Office,East,Massachusetts,Office Supplies,Envelopes,Bubble Mailers,7,63.92,0.0,447.44,121.31
+ORD-2023-1604,2023-12-12,Standard Class,Consumer,East,California,Furniture,Bookcases,Corner Bookcase,10,506.88,0.2,4055.04,471.76
+ORD-2023-1605,2023-09-18,Same Day,Home Office,North,Pennsylvania,Furniture,Storage,Shelf Unit,4,111.73,0.2,357.54,51.57
+ORD-2023-1606,2023-11-30,First Class,Corporate,North,Colorado,Furniture,Tables,Conference Table,6,778.6,0.3,3270.12,542.99
+ORD-2023-1607,2023-01-30,Second Class,Corporate,West,Ohio,Office Supplies,Paper,Graph Paper,4,68.45,0.3,191.66,64.12
+ORD-2023-1608,2023-08-28,First Class,Home Office,Central,Arizona,Office Supplies,Pens,Highlighters,6,79.97,0.0,479.82,143.59
+ORD-2023-1609,2023-01-02,Second Class,Home Office,West,Georgia,Office Supplies,Binders,Clip Binder,8,36.49,0.3,204.34,56.74
+ORD-2023-1610,2023-07-24,First Class,Consumer,West,California,Technology,Accessories,Logitech Mouse,9,217.02,0.2,1562.54,428.88
+ORD-2023-1611,2023-07-04,Second Class,Corporate,East,Georgia,Technology,Laptops,MacBook Pro,5,1092.31,0.0,5461.55,982.37
+ORD-2023-1612,2023-04-01,Standard Class,Corporate,North,New Jersey,Technology,Phones,Samsung Galaxy,4,492.35,0.3,1378.58,243.48
+ORD-2023-1613,2023-09-27,Second Class,Consumer,Central,Ohio,Furniture,Chairs,Ergonomic Pro,4,579.93,0.1,2087.75,402.79
+ORD-2023-1614,2023-05-06,First Class,Consumer,East,Georgia,Office Supplies,Binders,Folder Pack,1,17.01,0.2,13.61,5.23
+ORD-2023-1615,2023-09-08,Standard Class,Home Office,West,Pennsylvania,Office Supplies,Paper,Graph Paper,9,76.36,0.0,687.24,206.0
+ORD-2023-1616,2023-08-26,Same Day,Home Office,West,Tennessee,Furniture,Bookcases,Cabinet,5,539.44,0.3,1888.04,204.46
+ORD-2023-1617,2023-04-23,First Class,Consumer,West,Arizona,Furniture,Tables,Folding Table,7,753.56,0.2,4219.94,475.28
+ORD-2023-1618,2023-02-13,Standard Class,Home Office,North,Massachusetts,Furniture,Bookcases,Corner Bookcase,9,386.79,0.1,3133.0,432.59
+ORD-2023-1619,2023-09-12,Same Day,Consumer,North,Georgia,Furniture,Storage,Filing Cabinet,5,338.55,0.2,1354.2,204.69
+ORD-2023-1620,2023-11-26,Standard Class,Consumer,East,Virginia,Furniture,Tables,Standing Desk,1,320.31,0.0,320.31,42.36
+ORD-2023-1621,2023-12-16,First Class,Consumer,North,Michigan,Technology,Laptops,ThinkPad X1,6,1185.54,0.2,5690.59,1445.58
+ORD-2023-1622,2023-01-07,Second Class,Consumer,South,Ohio,Office Supplies,Binders,Clip Binder,8,57.5,0.1,414.0,140.78
+ORD-2023-1623,2023-08-25,Same Day,Corporate,North,Ohio,Technology,Accessories,Keyboard Pro,8,702.46,0.2,4495.74,1210.86
+ORD-2023-1624,2023-06-06,Same Day,Consumer,East,Arizona,Furniture,Bookcases,Floating Shelf,7,577.17,0.2,3232.15,346.14
+ORD-2023-1625,2023-01-17,Second Class,Corporate,West,Washington,Technology,Accessories,Webcam HD,2,825.01,0.2,1320.02,370.89
+ORD-2023-1626,2023-11-24,Second Class,Home Office,North,Texas,Technology,Laptops,Dell XPS,10,758.49,0.1,6826.41,1307.01
+ORD-2023-1627,2023-04-30,First Class,Consumer,North,Indiana,Office Supplies,Paper,Graph Paper,1,44.03,0.0,44.03,17.09
+ORD-2023-1628,2023-03-08,Second Class,Corporate,Central,Illinois,Furniture,Storage,Filing Cabinet,4,668.89,0.0,2675.56,426.31
+ORD-2023-1629,2023-06-08,Standard Class,Consumer,Central,Illinois,Technology,Monitors,"Samsung 32""",8,142.76,0.2,913.66,180.37
+ORD-2023-1630,2023-10-19,Standard Class,Home Office,South,Michigan,Furniture,Storage,Filing Cabinet,8,686.7,0.1,4944.24,791.93
+ORD-2023-1631,2023-03-31,Same Day,Corporate,South,Pennsylvania,Technology,Laptops,HP Spectre,10,188.52,0.0,1885.2,358.45
+ORD-2023-1632,2023-11-18,Same Day,Corporate,Central,Missouri,Furniture,Chairs,Executive Chair,2,135.1,0.0,270.2,38.34
+ORD-2023-1633,2023-03-26,Standard Class,Consumer,North,Massachusetts,Technology,Phones,OnePlus 11,7,548.3,0.0,3838.1,596.51
+ORD-2023-1634,2023-02-28,Standard Class,Corporate,West,New York,Furniture,Storage,Shelf Unit,9,593.78,0.1,4809.62,860.14
+ORD-2023-1635,2023-03-24,Standard Class,Corporate,West,Missouri,Technology,Phones,Samsung Galaxy,7,294.26,0.0,2059.82,358.95
+ORD-2023-1636,2023-07-03,Standard Class,Corporate,West,Indiana,Technology,Phones,Samsung Galaxy,2,616.4,0.0,1232.8,197.77
+ORD-2023-1637,2023-07-13,Standard Class,Consumer,West,California,Technology,Accessories,Keyboard Pro,7,90.52,0.3,443.55,107.47
+ORD-2023-1638,2023-04-23,Same Day,Consumer,East,Indiana,Office Supplies,Binders,Spiral Binder,2,64.54,0.2,103.26,25.53
+ORD-2023-1639,2023-10-05,Standard Class,Consumer,South,Virginia,Furniture,Chairs,Executive Chair,6,369.54,0.1,1995.52,247.74
+ORD-2023-1640,2023-04-23,Standard Class,Consumer,East,Ohio,Office Supplies,Pens,Highlighters,7,98.39,0.0,688.73,232.97
+ORD-2023-1641,2023-10-19,Same Day,Home Office,West,Illinois,Furniture,Chairs,Task Chair,6,628.44,0.3,2639.45,391.67
+ORD-2023-1642,2023-06-21,Second Class,Home Office,East,Indiana,Office Supplies,Envelopes,Business Envelopes,10,7.02,0.0,70.2,18.64
+ORD-2023-1643,2023-08-08,First Class,Consumer,West,Tennessee,Office Supplies,Paper,A4 Ream,5,65.99,0.0,329.95,124.13
+ORD-2023-1644,2023-11-03,First Class,Corporate,South,Texas,Office Supplies,Pens,Marker Pack,9,82.21,0.0,739.89,185.88
+ORD-2023-1645,2023-06-19,Second Class,Home Office,North,Georgia,Technology,Laptops,Dell XPS,10,1315.42,0.3,9207.94,1425.37
+ORD-2023-1646,2023-09-09,Second Class,Consumer,East,New York,Technology,Phones,Samsung Galaxy,3,909.31,0.0,2727.93,602.82
+ORD-2023-1647,2023-08-07,Same Day,Consumer,South,Pennsylvania,Furniture,Tables,Conference Table,10,285.45,0.3,1998.15,246.02
+ORD-2023-1648,2023-09-04,Same Day,Consumer,East,Massachusetts,Furniture,Storage,Shelf Unit,7,609.15,0.1,3837.65,409.8
+ORD-2023-1649,2023-07-15,Second Class,Home Office,South,North Carolina,Technology,Accessories,Keyboard Pro,7,722.29,0.2,4044.82,879.63
+ORD-2023-1650,2023-06-20,Second Class,Consumer,West,California,Office Supplies,Envelopes,Bubble Mailers,1,40.55,0.1,36.49,13.74
+ORD-2023-1651,2023-07-22,Standard Class,Home Office,North,Arizona,Furniture,Storage,Drawer Unit,1,169.62,0.0,169.62,20.78
+ORD-2023-1652,2023-08-12,First Class,Home Office,North,Texas,Office Supplies,Pens,Gel Pens,7,28.02,0.0,196.14,73.72
+ORD-2023-1653,2023-07-05,Same Day,Home Office,East,Illinois,Office Supplies,Binders,Folder Pack,5,67.95,0.0,339.75,72.1
+ORD-2023-1654,2023-02-17,Second Class,Corporate,South,Arizona,Furniture,Chairs,Executive Chair,5,440.47,0.1,1982.12,312.67
+ORD-2023-1655,2023-07-30,Second Class,Corporate,East,Washington,Technology,Accessories,Keyboard Pro,5,59.31,0.0,296.55,48.4
+ORD-2023-1656,2023-12-23,Same Day,Home Office,South,Pennsylvania,Office Supplies,Envelopes,Padded Envelopes,3,23.81,0.0,71.43,21.46
+ORD-2023-1657,2023-02-26,Standard Class,Consumer,South,Pennsylvania,Office Supplies,Binders,Spiral Binder,4,43.84,0.3,122.75,45.95
+ORD-2023-1658,2023-02-25,Standard Class,Corporate,West,North Carolina,Technology,Accessories,Logitech Mouse,2,546.12,0.3,764.57,194.5
+ORD-2023-1659,2023-01-05,Second Class,Consumer,East,Indiana,Furniture,Chairs,Ergonomic Pro,1,454.45,0.0,454.45,85.84
+ORD-2023-1660,2023-08-31,First Class,Corporate,North,New Jersey,Office Supplies,Envelopes,Padded Envelopes,4,40.95,0.0,163.8,63.15
+ORD-2023-1661,2023-06-19,Second Class,Home Office,East,California,Technology,Monitors,ViewSonic,10,228.2,0.0,2282.0,462.41
+ORD-2023-1662,2023-11-13,First Class,Consumer,South,California,Office Supplies,Envelopes,Bubble Mailers,6,74.9,0.3,314.58,91.22
+ORD-2023-1663,2023-11-07,Same Day,Corporate,South,Florida,Furniture,Chairs,Task Chair,7,220.46,0.2,1234.58,226.99
+ORD-2023-1664,2023-09-16,Same Day,Corporate,East,Pennsylvania,Technology,Monitors,"Dell 27""",8,1434.82,0.0,11478.56,2088.37
+ORD-2023-1665,2023-12-04,First Class,Consumer,East,Washington,Technology,Monitors,"Dell 27""",5,369.55,0.3,1293.42,220.2
+ORD-2023-1666,2023-03-11,First Class,Home Office,Central,Georgia,Office Supplies,Envelopes,Letter Envelopes,10,66.18,0.1,595.62,222.66
+ORD-2023-1667,2023-07-15,Standard Class,Corporate,Central,Michigan,Furniture,Tables,Conference Table,2,324.97,0.0,649.94,111.8
+ORD-2023-1668,2023-03-01,Standard Class,Corporate,Central,Michigan,Furniture,Tables,L-Shaped Desk,1,216.7,0.1,195.03,26.09
+ORD-2023-1669,2023-07-06,Standard Class,Corporate,West,Missouri,Office Supplies,Binders,3-Ring Binder,8,33.2,0.0,265.6,79.67
+ORD-2023-1670,2023-08-22,Standard Class,Home Office,West,Colorado,Office Supplies,Pens,Marker Pack,6,16.73,0.3,70.27,22.02
+ORD-2023-1671,2023-11-20,First Class,Consumer,West,Illinois,Furniture,Bookcases,Cabinet,4,752.79,0.3,2107.81,231.29
+ORD-2023-1672,2023-04-02,Second Class,Home Office,South,California,Office Supplies,Envelopes,Padded Envelopes,9,49.98,0.0,449.82,155.81
+ORD-2023-1673,2023-07-20,Second Class,Home Office,East,Missouri,Office Supplies,Pens,Highlighters,7,80.17,0.0,561.19,203.69
+ORD-2023-1674,2023-12-30,Same Day,Corporate,North,Michigan,Furniture,Tables,Conference Table,3,659.14,0.3,1384.19,146.48
+ORD-2023-1675,2023-10-22,Second Class,Corporate,East,Texas,Office Supplies,Binders,Clip Binder,2,94.78,0.0,189.56,73.26
+ORD-2023-1676,2023-11-29,Same Day,Home Office,North,Georgia,Office Supplies,Envelopes,Bubble Mailers,1,33.76,0.2,27.01,10.31
+ORD-2023-1677,2023-12-01,Same Day,Home Office,South,North Carolina,Office Supplies,Paper,Graph Paper,8,12.85,0.1,92.52,30.11
+ORD-2023-1678,2023-09-18,Standard Class,Home Office,West,Maryland,Technology,Monitors,"Samsung 32""",3,606.74,0.0,1820.22,417.61
+ORD-2023-1679,2023-02-20,Standard Class,Home Office,North,Washington,Technology,Laptops,HP Spectre,9,1235.32,0.0,11117.88,2473.67
+ORD-2023-1680,2023-10-27,Standard Class,Home Office,Central,Pennsylvania,Office Supplies,Paper,Legal Pad,10,47.49,0.0,474.9,110.25
+ORD-2023-1681,2023-03-07,First Class,Home Office,Central,Texas,Technology,Laptops,Dell XPS,2,1470.9,0.2,2353.44,415.74
+ORD-2023-1682,2023-12-03,First Class,Home Office,East,Missouri,Technology,Accessories,Logitech Mouse,8,252.79,0.0,2022.32,473.25
+ORD-2023-1683,2023-09-19,Standard Class,Consumer,West,Ohio,Office Supplies,Paper,A4 Ream,3,95.96,0.2,230.3,71.25
+ORD-2023-1684,2023-10-30,First Class,Consumer,North,North Carolina,Furniture,Tables,Folding Table,7,197.59,0.0,1383.13,229.44
+ORD-2023-1685,2023-12-22,First Class,Home Office,West,Ohio,Office Supplies,Binders,3-Ring Binder,6,53.59,0.0,321.54,91.81
+ORD-2023-1686,2023-03-20,Second Class,Home Office,North,New York,Furniture,Storage,Filing Cabinet,5,159.19,0.0,795.95,107.17
+ORD-2023-1687,2023-02-15,First Class,Consumer,North,California,Furniture,Bookcases,Corner Bookcase,2,777.52,0.0,1555.04,272.83
+ORD-2023-1688,2023-03-05,First Class,Consumer,West,Maryland,Office Supplies,Pens,Gel Pens,5,90.17,0.0,450.85,120.48
+ORD-2023-1689,2023-07-19,Second Class,Home Office,West,North Carolina,Furniture,Storage,Shelf Unit,1,593.52,0.0,593.52,82.55
+ORD-2023-1690,2023-05-17,Same Day,Home Office,East,Massachusetts,Office Supplies,Pens,Marker Pack,3,49.52,0.0,148.56,38.57
+ORD-2023-1691,2023-08-08,Standard Class,Home Office,Central,Michigan,Office Supplies,Binders,Folder Pack,7,65.29,0.0,457.03,156.03
+ORD-2023-1692,2023-02-17,First Class,Home Office,West,Missouri,Office Supplies,Paper,A4 Ream,8,95.1,0.3,532.56,160.6
+ORD-2023-1693,2023-03-11,Second Class,Consumer,South,California,Furniture,Chairs,Mesh Chair,7,619.76,0.3,3036.82,499.57
+ORD-2023-1694,2023-09-28,Second Class,Home Office,Central,Pennsylvania,Technology,Monitors,LG UltraWide,2,582.22,0.0,1164.44,244.3
+ORD-2023-1695,2023-07-14,Second Class,Home Office,West,Missouri,Furniture,Chairs,Task Chair,2,427.85,0.0,855.7,146.69
+ORD-2023-1696,2023-10-19,Same Day,Corporate,South,Texas,Technology,Accessories,Logitech Mouse,6,58.54,0.0,351.24,54.33
+ORD-2023-1697,2023-04-06,Same Day,Corporate,South,Ohio,Furniture,Chairs,Ergonomic Pro,2,726.93,0.1,1308.47,138.2
+ORD-2023-1698,2023-12-03,First Class,Corporate,North,Virginia,Technology,Monitors,ViewSonic,7,1343.68,0.1,8465.18,2036.97
+ORD-2023-1699,2023-08-13,First Class,Consumer,West,Ohio,Technology,Accessories,Webcam HD,2,324.87,0.3,454.82,89.93
+ORD-2023-1700,2023-01-17,First Class,Home Office,West,Florida,Office Supplies,Binders,Clip Binder,7,69.76,0.0,488.32,131.1
+ORD-2023-1701,2023-07-24,Standard Class,Consumer,Central,California,Office Supplies,Envelopes,Bubble Mailers,3,77.9,0.0,233.7,51.27
+ORD-2023-1702,2023-06-25,First Class,Corporate,South,Michigan,Office Supplies,Paper,Graph Paper,8,63.67,0.3,356.55,107.69
+ORD-2023-1703,2023-05-08,Same Day,Home Office,North,Ohio,Technology,Accessories,Keyboard Pro,8,1074.37,0.2,6875.97,1613.55
+ORD-2023-1704,2023-04-07,Second Class,Consumer,Central,Washington,Office Supplies,Binders,Spiral Binder,1,18.89,0.0,18.89,6.06
+ORD-2023-1705,2023-02-16,Second Class,Home Office,East,Georgia,Furniture,Storage,Drawer Unit,6,124.17,0.0,745.02,98.63
+ORD-2023-1706,2023-05-18,First Class,Consumer,North,Texas,Furniture,Bookcases,Cabinet,3,117.53,0.0,352.59,46.08
+ORD-2023-1707,2023-05-24,Same Day,Corporate,Central,Virginia,Technology,Monitors,LG UltraWide,6,491.32,0.2,2358.34,603.03
+ORD-2023-1708,2023-03-08,First Class,Consumer,North,Ohio,Furniture,Bookcases,Floating Shelf,10,718.78,0.3,5031.46,800.83
+ORD-2023-1709,2023-01-22,Same Day,Home Office,Central,Florida,Office Supplies,Binders,Spiral Binder,2,33.64,0.1,60.55,23.5
+ORD-2023-1710,2023-04-14,Second Class,Consumer,Central,Arizona,Office Supplies,Binders,3-Ring Binder,9,77.14,0.2,555.41,214.12
+ORD-2023-1711,2023-07-07,Same Day,Consumer,South,Arizona,Office Supplies,Paper,Graph Paper,9,7.08,0.2,50.98,13.22
+ORD-2023-1712,2023-03-08,Same Day,Home Office,North,Tennessee,Technology,Phones,Samsung Galaxy,9,1311.87,0.2,9445.46,1933.56
+ORD-2023-1713,2023-07-19,Standard Class,Consumer,South,Pennsylvania,Office Supplies,Pens,Marker Pack,10,88.52,0.2,708.16,206.77
+ORD-2023-1714,2023-12-29,First Class,Corporate,Central,Missouri,Furniture,Bookcases,Corner Bookcase,2,112.84,0.0,225.68,36.69
+ORD-2023-1715,2023-05-23,Standard Class,Consumer,West,California,Furniture,Chairs,Executive Chair,6,780.0,0.3,3276.0,604.61
+ORD-2023-1716,2023-05-16,Standard Class,Consumer,West,Virginia,Furniture,Bookcases,Floating Shelf,4,281.38,0.0,1125.52,172.62
+ORD-2023-1717,2023-10-26,Second Class,Home Office,East,Massachusetts,Office Supplies,Envelopes,Padded Envelopes,4,64.83,0.1,233.39,55.55
+ORD-2023-1718,2023-04-29,Same Day,Consumer,South,Pennsylvania,Furniture,Tables,Folding Table,8,700.89,0.1,5046.41,958.32
+ORD-2023-1719,2023-04-03,Same Day,Consumer,North,Colorado,Technology,Accessories,Keyboard Pro,4,150.71,0.3,421.99,119.04
+ORD-2023-1720,2023-02-21,Same Day,Corporate,Central,California,Technology,Phones,iPhone 14,2,1248.52,0.0,2497.04,428.11
+ORD-2023-1721,2023-02-12,First Class,Consumer,North,New York,Technology,Phones,iPhone 14,4,251.88,0.0,1007.52,196.04
+ORD-2023-1722,2023-09-03,Standard Class,Home Office,West,California,Technology,Phones,Pixel 7,1,199.08,0.1,179.17,30.95
+ORD-2023-1723,2023-04-25,First Class,Consumer,East,Michigan,Technology,Monitors,ViewSonic,4,1386.45,0.3,3882.06,1019.46
+ORD-2023-1724,2023-02-27,First Class,Consumer,South,Virginia,Technology,Phones,Samsung Galaxy,2,942.76,0.0,1885.52,513.27
+ORD-2023-1725,2023-11-06,Second Class,Home Office,West,Arizona,Technology,Monitors,"Samsung 32""",3,1345.02,0.0,4035.06,806.96
+ORD-2023-1726,2023-02-23,Standard Class,Home Office,North,California,Furniture,Bookcases,Floating Shelf,3,185.54,0.1,500.96,85.12
+ORD-2023-1727,2023-09-02,Standard Class,Consumer,East,New Jersey,Technology,Monitors,"Samsung 32""",3,313.71,0.1,847.02,184.25
+ORD-2023-1728,2023-07-31,Second Class,Home Office,Central,Washington,Office Supplies,Pens,Marker Pack,7,51.8,0.2,290.08,103.81
+ORD-2023-1729,2023-07-16,Standard Class,Home Office,East,Georgia,Office Supplies,Envelopes,Bubble Mailers,6,6.63,0.2,31.82,9.4
+ORD-2023-1730,2023-03-10,First Class,Consumer,East,Massachusetts,Technology,Accessories,USB Hub,3,1261.12,0.1,3405.02,633.37
+ORD-2023-1731,2023-04-25,Second Class,Home Office,East,Washington,Office Supplies,Binders,3-Ring Binder,1,10.14,0.0,10.14,3.34
+ORD-2023-1732,2023-02-07,First Class,Consumer,South,Illinois,Office Supplies,Binders,3-Ring Binder,2,83.95,0.1,151.11,35.81
+ORD-2023-1733,2023-04-04,Same Day,Corporate,South,New Jersey,Office Supplies,Binders,Folder Pack,8,32.24,0.0,257.92,56.95
+ORD-2023-1734,2023-11-25,Same Day,Consumer,East,Arizona,Office Supplies,Binders,Spiral Binder,8,92.32,0.2,590.85,156.63
+ORD-2023-1735,2023-04-27,Same Day,Home Office,South,Illinois,Technology,Accessories,Logitech Mouse,4,630.58,0.3,1765.62,499.37
+ORD-2023-1736,2023-11-06,Same Day,Corporate,East,Washington,Office Supplies,Envelopes,Business Envelopes,3,45.3,0.0,135.9,31.19
+ORD-2023-1737,2023-02-09,First Class,Consumer,North,Pennsylvania,Office Supplies,Pens,Ballpoint Set,9,6.04,0.0,54.36,13.25
+ORD-2023-1738,2023-04-14,Standard Class,Home Office,East,Maryland,Technology,Accessories,Logitech Mouse,8,116.24,0.0,929.92,263.57
+ORD-2023-1739,2023-05-25,First Class,Corporate,South,Illinois,Office Supplies,Binders,Folder Pack,2,52.84,0.2,84.54,30.04
+ORD-2023-1740,2023-03-18,Standard Class,Home Office,East,Michigan,Office Supplies,Envelopes,Business Envelopes,3,89.09,0.0,267.27,101.97
+ORD-2023-1741,2023-04-29,First Class,Home Office,West,Massachusetts,Office Supplies,Binders,Spiral Binder,3,86.32,0.1,233.06,50.62
+ORD-2023-1742,2023-12-31,Same Day,Consumer,South,Florida,Technology,Laptops,Dell XPS,1,256.8,0.0,256.8,56.46
+ORD-2023-1743,2023-08-21,First Class,Consumer,North,Maryland,Technology,Accessories,Keyboard Pro,6,562.38,0.1,3036.85,571.08
+ORD-2023-1744,2023-08-31,Same Day,Home Office,North,Texas,Furniture,Tables,Standing Desk,6,368.68,0.3,1548.46,180.56
+ORD-2023-1745,2023-07-07,Same Day,Consumer,Central,Indiana,Office Supplies,Pens,Highlighters,8,69.84,0.2,446.98,172.51
+ORD-2023-1746,2023-01-30,First Class,Consumer,West,Washington,Office Supplies,Paper,Legal Pad,3,26.19,0.1,70.71,23.37
+ORD-2023-1747,2023-06-28,Second Class,Consumer,South,Florida,Furniture,Storage,Filing Cabinet,7,223.62,0.0,1565.34,212.6
+ORD-2023-1748,2023-11-06,Same Day,Corporate,South,Texas,Technology,Monitors,"Dell 27""",9,275.82,0.0,2482.38,568.47
+ORD-2023-1749,2023-11-04,Second Class,Corporate,South,Texas,Technology,Accessories,Webcam HD,4,1308.63,0.0,5234.52,980.29
+ORD-2023-1750,2023-04-01,Standard Class,Corporate,East,Michigan,Technology,Phones,Pixel 7,8,1313.37,0.0,10506.96,1873.37
+ORD-2023-1751,2023-01-28,Second Class,Consumer,East,Virginia,Furniture,Bookcases,Floating Shelf,7,465.56,0.3,2281.24,329.21
+ORD-2023-1752,2023-12-21,Second Class,Consumer,Central,New Jersey,Furniture,Chairs,Executive Chair,6,725.48,0.1,3917.59,716.08
+ORD-2023-1753,2023-02-28,Same Day,Consumer,South,Maryland,Furniture,Chairs,Mesh Chair,2,616.91,0.3,863.67,133.13
+ORD-2023-1754,2023-03-27,Second Class,Consumer,Central,Maryland,Furniture,Tables,L-Shaped Desk,1,341.93,0.0,341.93,51.35
+ORD-2023-1755,2023-03-05,First Class,Corporate,South,Virginia,Office Supplies,Envelopes,Business Envelopes,9,36.9,0.0,332.1,97.17
+ORD-2023-1756,2023-07-11,First Class,Corporate,West,Arizona,Office Supplies,Binders,Clip Binder,5,91.06,0.0,455.3,177.19
+ORD-2023-1757,2023-02-23,Same Day,Consumer,East,Colorado,Office Supplies,Paper,Graph Paper,9,60.22,0.0,541.98,178.96
+ORD-2023-1758,2023-08-04,Second Class,Consumer,West,Tennessee,Technology,Monitors,ViewSonic,2,558.39,0.3,781.75,193.02
+ORD-2023-1759,2023-07-22,First Class,Corporate,East,Michigan,Furniture,Tables,L-Shaped Desk,7,82.99,0.0,580.93,61.81
+ORD-2023-1760,2023-03-20,Same Day,Consumer,North,Georgia,Office Supplies,Pens,Highlighters,9,66.22,0.0,595.98,211.12
+ORD-2023-1761,2023-10-23,First Class,Corporate,South,Indiana,Technology,Monitors,LG UltraWide,3,684.23,0.2,1642.15,278.55
+ORD-2023-1762,2023-10-23,Second Class,Corporate,South,New York,Office Supplies,Pens,Marker Pack,2,78.15,0.0,156.3,33.61
+ORD-2023-1763,2023-12-29,Second Class,Home Office,Central,Massachusetts,Technology,Monitors,"Dell 27""",6,320.5,0.0,1923.0,432.05
+ORD-2023-1764,2023-05-06,Second Class,Consumer,South,California,Furniture,Chairs,Task Chair,10,159.87,0.0,1598.7,183.27
+ORD-2023-1765,2023-05-25,First Class,Corporate,North,Ohio,Technology,Phones,iPhone 14,7,195.97,0.1,1234.61,346.45
+ORD-2023-1766,2023-02-09,Same Day,Corporate,West,Pennsylvania,Office Supplies,Envelopes,Business Envelopes,3,67.67,0.3,142.11,45.36
+ORD-2023-1767,2023-01-17,Standard Class,Home Office,East,Pennsylvania,Furniture,Bookcases,Cabinet,9,747.14,0.0,6724.26,1030.4
+ORD-2023-1768,2023-09-23,Second Class,Consumer,Central,California,Technology,Laptops,ThinkPad X1,6,250.92,0.0,1505.52,285.03
+ORD-2023-1769,2023-09-04,Same Day,Corporate,West,Arizona,Technology,Accessories,USB Hub,9,1422.2,0.0,12799.8,3132.0
+ORD-2023-1770,2023-05-24,Same Day,Consumer,South,Arizona,Technology,Accessories,Keyboard Pro,8,664.42,0.2,4252.29,715.23
+ORD-2023-1771,2023-07-16,Standard Class,Home Office,South,Massachusetts,Technology,Accessories,USB Hub,3,1339.7,0.1,3617.19,697.17
+ORD-2023-1772,2023-11-27,Second Class,Consumer,Central,New Jersey,Furniture,Storage,Filing Cabinet,7,337.58,0.3,1654.14,229.01
+ORD-2023-1773,2023-03-16,Standard Class,Home Office,North,New Jersey,Technology,Phones,Pixel 7,4,724.8,0.2,2319.36,377.46
+ORD-2023-1774,2023-05-26,First Class,Home Office,Central,Colorado,Technology,Laptops,Dell XPS,2,882.23,0.1,1588.01,311.17
+ORD-2023-1775,2023-06-13,Standard Class,Corporate,West,North Carolina,Technology,Phones,OnePlus 11,7,222.93,0.2,1248.41,255.35
+ORD-2023-1776,2023-10-23,First Class,Corporate,East,Illinois,Furniture,Chairs,Ergonomic Pro,7,464.1,0.0,3248.7,529.63
+ORD-2023-1777,2023-02-05,First Class,Corporate,South,Virginia,Technology,Monitors,"Samsung 32""",7,165.66,0.0,1159.62,238.79
+ORD-2023-1778,2023-12-23,Standard Class,Home Office,South,California,Furniture,Chairs,Task Chair,4,87.49,0.0,349.96,63.88
+ORD-2023-1779,2023-08-12,First Class,Home Office,West,Missouri,Technology,Phones,Samsung Galaxy,1,1404.46,0.0,1404.46,236.83
+ORD-2023-1780,2023-06-05,Second Class,Corporate,East,Illinois,Furniture,Bookcases,Cabinet,10,170.93,0.2,1367.44,252.84
+ORD-2023-1781,2023-07-31,Same Day,Home Office,South,Tennessee,Office Supplies,Paper,Legal Pad,5,26.45,0.0,132.25,46.01
+ORD-2023-1782,2023-12-31,Standard Class,Home Office,East,New York,Furniture,Tables,Conference Table,8,89.45,0.1,644.04,78.52
+ORD-2023-1783,2023-02-23,Same Day,Home Office,North,Illinois,Technology,Accessories,USB Hub,9,203.21,0.1,1646.0,465.34
+ORD-2023-1784,2023-11-14,First Class,Consumer,Central,Arizona,Technology,Monitors,LG UltraWide,3,1045.09,0.0,3135.27,543.79
+ORD-2023-1785,2023-02-24,First Class,Consumer,East,California,Technology,Phones,OnePlus 11,8,1009.73,0.2,6462.27,1066.9
+ORD-2023-1786,2023-08-09,First Class,Home Office,West,Texas,Technology,Monitors,ViewSonic,8,445.25,0.3,2493.4,689.42
+ORD-2023-1787,2023-04-10,First Class,Home Office,North,Indiana,Technology,Monitors,LG UltraWide,10,765.74,0.3,5360.18,1001.61
+ORD-2023-1788,2023-02-26,First Class,Home Office,West,Georgia,Technology,Phones,iPhone 14,2,821.59,0.3,1150.23,285.82
+ORD-2023-1789,2023-07-20,Second Class,Corporate,South,Pennsylvania,Technology,Laptops,ThinkPad X1,4,554.07,0.3,1551.4,239.55
+ORD-2023-1790,2023-04-05,Second Class,Home Office,Central,Pennsylvania,Office Supplies,Envelopes,Padded Envelopes,6,36.55,0.1,197.37,46.49
+ORD-2023-1791,2023-01-07,First Class,Consumer,South,New York,Furniture,Bookcases,5-Shelf Bookcase,3,694.22,0.1,1874.39,295.19
+ORD-2023-1792,2023-09-08,First Class,Consumer,West,Georgia,Furniture,Chairs,Ergonomic Pro,9,623.59,0.0,5612.31,743.15
+ORD-2023-1793,2023-06-21,Same Day,Home Office,South,North Carolina,Furniture,Bookcases,Floating Shelf,6,675.98,0.0,4055.88,751.24
+ORD-2023-1794,2023-12-06,Standard Class,Home Office,Central,Illinois,Furniture,Chairs,Task Chair,7,554.74,0.1,3494.86,376.68
+ORD-2023-1795,2023-10-23,Same Day,Consumer,South,Florida,Furniture,Tables,Standing Desk,5,568.74,0.1,2559.33,496.15
+ORD-2023-1796,2023-09-27,Same Day,Corporate,West,North Carolina,Furniture,Bookcases,Floating Shelf,5,497.25,0.2,1989.0,230.86
+ORD-2023-1797,2023-08-21,Same Day,Consumer,Central,Illinois,Furniture,Bookcases,5-Shelf Bookcase,8,456.69,0.2,2922.82,481.65
+ORD-2023-1798,2023-06-05,Same Day,Consumer,South,Texas,Furniture,Chairs,Task Chair,4,507.01,0.0,2028.04,213.87
+ORD-2023-1799,2023-06-30,First Class,Corporate,East,Indiana,Technology,Accessories,Keyboard Pro,9,274.8,0.3,1731.24,311.57
+ORD-2023-1800,2023-10-27,First Class,Corporate,East,Georgia,Furniture,Tables,Standing Desk,7,776.17,0.0,5433.19,1020.45
+ORD-2023-1801,2023-11-02,Second Class,Home Office,North,Ohio,Technology,Monitors,"Samsung 32""",5,246.75,0.0,1233.75,238.42
+ORD-2023-1802,2023-11-18,Standard Class,Corporate,South,Illinois,Office Supplies,Binders,Clip Binder,9,93.81,0.3,591.0,162.15
+ORD-2023-1803,2023-07-01,Standard Class,Corporate,South,Missouri,Furniture,Storage,Shelf Unit,1,383.06,0.2,306.45,57.19
+ORD-2023-1804,2023-05-05,First Class,Home Office,Central,Texas,Office Supplies,Pens,Marker Pack,7,48.97,0.2,274.23,80.31
+ORD-2023-1805,2023-01-28,Standard Class,Corporate,East,Michigan,Technology,Accessories,Logitech Mouse,10,748.13,0.3,5236.91,1210.61
+ORD-2023-1806,2023-09-19,Same Day,Home Office,East,Illinois,Office Supplies,Binders,Spiral Binder,4,19.7,0.3,55.16,14.67
+ORD-2023-1807,2023-01-04,Standard Class,Consumer,South,Illinois,Office Supplies,Binders,3-Ring Binder,10,28.48,0.0,284.8,84.09
+ORD-2023-1808,2023-09-16,Same Day,Corporate,South,Tennessee,Furniture,Chairs,Ergonomic Pro,3,686.04,0.2,1646.5,273.84
+ORD-2023-1809,2023-12-03,Standard Class,Home Office,Central,Pennsylvania,Technology,Monitors,LG UltraWide,3,1236.9,0.3,2597.49,639.89
+ORD-2023-1810,2023-04-13,Standard Class,Home Office,South,Maryland,Furniture,Bookcases,Floating Shelf,8,278.13,0.0,2225.04,326.54
+ORD-2023-1811,2023-08-06,Same Day,Consumer,West,California,Technology,Accessories,Webcam HD,10,489.0,0.2,3912.0,831.97
+ORD-2023-1812,2023-07-01,Second Class,Consumer,West,Virginia,Furniture,Storage,Drawer Unit,9,442.31,0.3,2786.55,424.27
+ORD-2023-1813,2023-09-20,First Class,Home Office,East,Massachusetts,Technology,Laptops,ThinkPad X1,3,453.59,0.1,1224.69,199.63
+ORD-2023-1814,2023-11-27,First Class,Home Office,South,Illinois,Furniture,Storage,Storage Box,6,498.12,0.1,2689.85,298.79
+ORD-2023-1815,2023-01-16,Same Day,Corporate,West,New Jersey,Technology,Phones,iPhone 14,4,1472.93,0.0,5891.72,989.32
+ORD-2023-1816,2023-03-31,First Class,Home Office,South,Florida,Furniture,Chairs,Ergonomic Pro,1,132.47,0.2,105.98,17.15
+ORD-2023-1817,2023-01-16,Second Class,Corporate,West,Maryland,Furniture,Chairs,Mesh Chair,9,261.8,0.0,2356.2,295.22
+ORD-2023-1818,2023-03-24,Standard Class,Home Office,South,Florida,Office Supplies,Binders,3-Ring Binder,4,5.5,0.1,19.8,6.18
+ORD-2023-1819,2023-02-06,Same Day,Consumer,North,Indiana,Technology,Monitors,LG UltraWide,6,566.9,0.0,3401.4,720.87
+ORD-2023-1820,2023-11-17,First Class,Home Office,South,Florida,Technology,Phones,Samsung Galaxy,2,773.13,0.0,1546.26,283.85
+ORD-2023-1821,2023-05-29,First Class,Consumer,North,New York,Furniture,Bookcases,5-Shelf Bookcase,9,694.3,0.2,4998.96,665.37
+ORD-2023-1822,2023-11-13,Standard Class,Corporate,East,Texas,Office Supplies,Paper,Graph Paper,6,89.36,0.0,536.16,126.04
+ORD-2023-1823,2023-10-08,Standard Class,Corporate,North,Maryland,Office Supplies,Paper,Legal Pad,10,8.36,0.0,83.6,31.85
+ORD-2023-1824,2023-11-03,Standard Class,Corporate,Central,Florida,Technology,Monitors,LG UltraWide,1,770.07,0.1,693.06,134.49
+ORD-2023-1825,2023-04-27,Same Day,Home Office,East,California,Technology,Phones,Samsung Galaxy,9,749.15,0.0,6742.35,1420.77
+ORD-2023-1826,2023-08-07,First Class,Consumer,Central,Virginia,Technology,Phones,OnePlus 11,4,547.53,0.0,2190.12,507.45
+ORD-2023-1827,2023-04-27,Second Class,Home Office,South,Texas,Office Supplies,Paper,A4 Ream,2,31.85,0.0,63.7,17.39
+ORD-2023-1828,2023-12-02,Standard Class,Corporate,West,New York,Furniture,Tables,Folding Table,2,471.43,0.3,660.0,117.62
+ORD-2023-1829,2023-04-23,First Class,Home Office,South,Georgia,Office Supplies,Pens,Highlighters,9,56.43,0.0,507.87,111.59
+ORD-2023-1830,2023-07-30,Second Class,Consumer,Central,Indiana,Furniture,Bookcases,5-Shelf Bookcase,4,478.14,0.3,1338.79,238.94
+ORD-2023-1831,2023-03-14,Standard Class,Consumer,East,Tennessee,Technology,Monitors,ViewSonic,1,441.93,0.0,441.93,71.54
+ORD-2023-1832,2023-11-09,Same Day,Corporate,South,Texas,Furniture,Chairs,Mesh Chair,4,212.79,0.0,851.16,139.96
+ORD-2023-1833,2023-01-17,Second Class,Corporate,Central,California,Furniture,Chairs,Task Chair,6,527.5,0.3,2215.5,417.78
+ORD-2023-1834,2023-01-30,Same Day,Home Office,East,Arizona,Office Supplies,Envelopes,Padded Envelopes,10,29.71,0.1,267.39,78.64
+ORD-2023-1835,2023-05-02,Second Class,Consumer,West,Missouri,Technology,Accessories,USB Hub,5,539.42,0.0,2697.1,511.03
+ORD-2023-1836,2023-05-09,First Class,Home Office,Central,North Carolina,Technology,Phones,Pixel 7,3,693.52,0.0,2080.56,585.67
+ORD-2023-1837,2023-09-03,Standard Class,Home Office,Central,North Carolina,Technology,Monitors,"Dell 27""",10,849.6,0.0,8496.0,2167.41
+ORD-2023-1838,2023-05-22,Second Class,Home Office,North,Illinois,Furniture,Tables,Conference Table,10,247.52,0.0,2475.2,412.37
+ORD-2023-1839,2023-08-14,First Class,Consumer,Central,North Carolina,Furniture,Chairs,Executive Chair,1,697.39,0.3,488.17,53.22
+ORD-2023-1840,2023-05-01,Standard Class,Consumer,North,Georgia,Technology,Phones,OnePlus 11,4,522.39,0.1,1880.6,307.33
+ORD-2023-1841,2023-08-07,First Class,Home Office,North,New Jersey,Technology,Phones,Pixel 7,7,1351.22,0.0,9458.54,2233.09
+ORD-2023-1842,2023-03-24,Standard Class,Home Office,North,Florida,Technology,Accessories,Keyboard Pro,10,356.65,0.3,2496.55,551.94
+ORD-2023-1843,2023-10-25,Second Class,Home Office,North,Washington,Technology,Monitors,"Dell 27""",2,1435.01,0.2,2296.02,506.18
+ORD-2023-1844,2023-10-22,Standard Class,Home Office,Central,Colorado,Office Supplies,Envelopes,Letter Envelopes,8,35.11,0.0,280.88,101.25
+ORD-2023-1845,2023-05-31,Same Day,Consumer,West,New Jersey,Furniture,Tables,L-Shaped Desk,2,400.41,0.1,720.74,99.15
+ORD-2023-1846,2023-06-30,Same Day,Home Office,Central,Colorado,Office Supplies,Paper,Sticky Notes,4,59.09,0.0,236.36,89.02
+ORD-2023-1847,2023-05-06,First Class,Corporate,South,New Jersey,Office Supplies,Binders,Folder Pack,2,98.41,0.2,157.46,47.07
+ORD-2023-1848,2023-04-12,Same Day,Consumer,West,North Carolina,Furniture,Chairs,Executive Chair,9,418.3,0.0,3764.7,677.82
+ORD-2023-1849,2023-01-13,First Class,Corporate,West,Illinois,Technology,Laptops,HP Spectre,7,1060.55,0.0,7423.85,2022.7
+ORD-2023-1850,2023-06-22,First Class,Consumer,Central,Massachusetts,Office Supplies,Paper,A4 Ream,7,46.39,0.1,292.26,98.21
+ORD-2023-1851,2023-04-04,First Class,Consumer,Central,Massachusetts,Office Supplies,Paper,Legal Pad,7,73.64,0.0,515.48,195.91
+ORD-2023-1852,2023-02-19,Same Day,Consumer,West,Michigan,Furniture,Storage,Drawer Unit,6,625.26,0.0,3751.56,668.75
+ORD-2023-1853,2023-04-18,First Class,Consumer,South,Michigan,Office Supplies,Pens,Highlighters,3,46.7,0.0,140.1,36.7
+ORD-2023-1854,2023-05-13,Standard Class,Consumer,Central,Ohio,Technology,Laptops,ThinkPad X1,9,1266.25,0.0,11396.25,3198.94
+ORD-2023-1855,2023-10-04,First Class,Consumer,Central,Ohio,Technology,Phones,OnePlus 11,5,1415.62,0.2,5662.48,966.33
+ORD-2023-1856,2023-08-21,Same Day,Corporate,North,North Carolina,Technology,Phones,OnePlus 11,2,1303.53,0.0,2607.06,734.76
+ORD-2023-1857,2023-02-10,First Class,Consumer,West,North Carolina,Office Supplies,Paper,Sticky Notes,8,78.82,0.3,441.39,147.35
+ORD-2023-1858,2023-01-20,Standard Class,Home Office,South,California,Technology,Accessories,Keyboard Pro,4,248.47,0.3,695.72,125.11
+ORD-2023-1859,2023-08-29,Second Class,Corporate,West,Ohio,Furniture,Tables,Folding Table,2,697.15,0.0,1394.3,200.9
+ORD-2023-1860,2023-09-09,Same Day,Consumer,Central,North Carolina,Office Supplies,Binders,Spiral Binder,10,65.58,0.1,590.22,180.3
+ORD-2023-1861,2023-04-03,Same Day,Corporate,North,Colorado,Technology,Accessories,Webcam HD,6,837.95,0.0,5027.7,1052.73
+ORD-2023-1862,2023-08-17,Same Day,Consumer,North,New Jersey,Technology,Monitors,"Dell 27""",2,553.99,0.1,997.18,264.15
+ORD-2023-1863,2023-09-08,First Class,Corporate,Central,Indiana,Furniture,Tables,Standing Desk,4,643.64,0.0,2574.56,330.95
+ORD-2023-1864,2023-06-12,First Class,Corporate,South,Texas,Furniture,Storage,Shelf Unit,5,237.64,0.0,1188.2,157.75
+ORD-2023-1865,2023-07-29,Standard Class,Home Office,West,Colorado,Office Supplies,Binders,Spiral Binder,10,6.89,0.3,48.23,10.31
+ORD-2023-1866,2023-07-14,Standard Class,Home Office,East,Texas,Office Supplies,Pens,Highlighters,9,98.6,0.2,709.92,199.63
+ORD-2023-1867,2023-04-28,Second Class,Corporate,North,Missouri,Technology,Accessories,USB Hub,4,1413.02,0.2,4521.66,757.53
+ORD-2023-1868,2023-07-23,Standard Class,Corporate,South,Georgia,Technology,Laptops,ThinkPad X1,4,98.98,0.1,356.33,85.7
+ORD-2023-1869,2023-03-09,Same Day,Home Office,North,California,Technology,Phones,iPhone 14,1,1126.85,0.0,1126.85,282.99
+ORD-2023-1870,2023-07-20,Standard Class,Corporate,West,Michigan,Office Supplies,Pens,Highlighters,5,97.08,0.2,388.32,114.5
+ORD-2023-1871,2023-05-30,First Class,Home Office,South,Tennessee,Technology,Laptops,HP Spectre,5,1366.12,0.0,6830.6,1947.38
+ORD-2023-1872,2023-07-21,Standard Class,Consumer,North,Washington,Office Supplies,Paper,Graph Paper,4,15.35,0.0,61.4,16.57
+ORD-2023-1873,2023-11-19,Second Class,Corporate,East,New York,Technology,Laptops,MacBook Pro,3,634.63,0.2,1523.11,387.47
+ORD-2023-1874,2023-01-31,First Class,Home Office,South,Illinois,Furniture,Storage,Drawer Unit,1,487.02,0.0,487.02,62.89
+ORD-2023-1875,2023-04-18,Second Class,Home Office,Central,New Jersey,Furniture,Storage,Drawer Unit,8,450.39,0.3,2522.18,283.31
+ORD-2023-1876,2023-02-23,Standard Class,Consumer,South,Pennsylvania,Office Supplies,Paper,Graph Paper,9,46.57,0.0,419.13,90.96
+ORD-2023-1877,2023-08-06,Same Day,Home Office,South,Washington,Technology,Monitors,LG UltraWide,1,480.29,0.3,336.2,63.81
+ORD-2023-1878,2023-06-15,Second Class,Corporate,Central,Colorado,Furniture,Tables,Conference Table,6,260.89,0.0,1565.34,294.97
+ORD-2023-1879,2023-03-11,Same Day,Corporate,West,Pennsylvania,Office Supplies,Envelopes,Letter Envelopes,3,5.53,0.3,11.61,2.83
+ORD-2023-1880,2023-12-22,Standard Class,Consumer,East,Colorado,Office Supplies,Envelopes,Padded Envelopes,8,65.45,0.0,523.6,142.47
+ORD-2023-1881,2023-01-08,First Class,Home Office,West,Virginia,Furniture,Bookcases,Cabinet,10,752.7,0.3,5268.9,865.91
+ORD-2023-1882,2023-02-09,Second Class,Corporate,Central,North Carolina,Technology,Phones,Samsung Galaxy,10,198.37,0.1,1785.33,352.75
+ORD-2023-1883,2023-10-31,Standard Class,Consumer,Central,Georgia,Furniture,Storage,Storage Box,4,658.41,0.0,2633.64,389.23
+ORD-2023-1884,2023-01-01,Same Day,Home Office,North,Arizona,Technology,Phones,Samsung Galaxy,8,524.28,0.2,3355.39,690.9
+ORD-2023-1885,2023-07-17,Standard Class,Home Office,South,Colorado,Furniture,Bookcases,Floating Shelf,4,760.75,0.3,2130.1,251.05
+ORD-2023-1886,2023-08-12,Standard Class,Home Office,Central,Missouri,Furniture,Storage,Drawer Unit,7,208.17,0.1,1311.47,228.68
+ORD-2023-1887,2023-06-27,Second Class,Corporate,South,California,Technology,Laptops,HP Spectre,4,691.02,0.0,2764.08,545.51
+ORD-2023-1888,2023-07-08,First Class,Consumer,North,Tennessee,Office Supplies,Paper,Sticky Notes,7,29.04,0.3,142.3,31.35
+ORD-2023-1889,2023-10-20,Second Class,Corporate,East,Tennessee,Office Supplies,Envelopes,Business Envelopes,9,7.74,0.3,48.76,11.58
+ORD-2023-1890,2023-04-01,Same Day,Consumer,West,Texas,Technology,Monitors,"Dell 27""",6,191.34,0.0,1148.04,276.07
+ORD-2023-1891,2023-01-09,First Class,Home Office,North,Indiana,Office Supplies,Pens,Marker Pack,1,84.58,0.3,59.21,13.09
+ORD-2023-1892,2023-04-09,Same Day,Consumer,Central,Texas,Technology,Accessories,Logitech Mouse,5,932.37,0.3,3263.3,824.25
+ORD-2023-1893,2023-01-02,Same Day,Corporate,North,Maryland,Furniture,Bookcases,5-Shelf Bookcase,2,413.36,0.0,826.72,100.38
+ORD-2023-1894,2023-02-14,Second Class,Consumer,West,Virginia,Furniture,Chairs,Executive Chair,8,601.48,0.3,3368.29,548.39
+ORD-2023-1895,2023-04-08,First Class,Home Office,West,Pennsylvania,Furniture,Chairs,Mesh Chair,5,307.19,0.0,1535.95,198.99
+ORD-2023-1896,2023-04-13,Standard Class,Corporate,West,Tennessee,Furniture,Bookcases,Cabinet,6,331.18,0.1,1788.37,321.29
+ORD-2023-1897,2023-12-18,Second Class,Home Office,West,Arizona,Technology,Monitors,LG UltraWide,6,986.71,0.0,5920.26,1458.48
+ORD-2023-1898,2023-09-15,Second Class,Home Office,Central,North Carolina,Office Supplies,Pens,Ballpoint Set,4,15.95,0.3,44.66,14.45
+ORD-2023-1899,2023-09-01,Same Day,Home Office,West,Maryland,Furniture,Bookcases,Floating Shelf,1,155.32,0.0,155.32,18.53
+ORD-2023-1900,2023-09-01,First Class,Corporate,North,Pennsylvania,Furniture,Chairs,Executive Chair,8,621.47,0.2,3977.41,581.02
+ORD-2023-1901,2023-10-22,First Class,Consumer,South,Virginia,Office Supplies,Envelopes,Business Envelopes,10,33.52,0.0,335.2,116.44
+ORD-2023-1902,2023-09-17,Same Day,Home Office,East,Maryland,Furniture,Storage,Drawer Unit,1,199.8,0.2,159.84,30.67
+ORD-2023-1903,2023-09-26,First Class,Home Office,West,Texas,Office Supplies,Binders,Spiral Binder,2,81.14,0.1,146.05,41.08
+ORD-2023-1904,2023-08-24,First Class,Consumer,East,Michigan,Office Supplies,Binders,Spiral Binder,2,46.47,0.3,65.06,16.53
+ORD-2023-1905,2023-12-17,First Class,Consumer,Central,Florida,Furniture,Chairs,Mesh Chair,8,363.71,0.1,2618.71,432.5
+ORD-2023-1906,2023-08-26,Second Class,Corporate,West,Washington,Technology,Monitors,LG UltraWide,6,1352.13,0.1,7301.5,1699.76
+ORD-2023-1907,2023-10-01,Second Class,Consumer,East,Georgia,Furniture,Storage,Filing Cabinet,6,441.05,0.2,2117.04,365.51
+ORD-2023-1908,2023-02-09,Second Class,Consumer,West,Michigan,Technology,Monitors,LG UltraWide,7,184.63,0.0,1292.41,247.65
+ORD-2023-1909,2023-07-18,Second Class,Consumer,South,Washington,Technology,Accessories,Webcam HD,9,1259.64,0.3,7935.73,1989.59
+ORD-2023-1910,2023-12-02,Same Day,Consumer,South,Massachusetts,Technology,Laptops,ThinkPad X1,1,754.9,0.0,754.9,146.44
+ORD-2023-1911,2023-05-13,First Class,Corporate,East,Missouri,Office Supplies,Envelopes,Padded Envelopes,6,45.29,0.1,244.57,89.67
+ORD-2023-1912,2023-02-10,Same Day,Consumer,West,Arizona,Technology,Accessories,USB Hub,1,723.91,0.1,651.52,131.91
+ORD-2023-1913,2023-11-03,First Class,Home Office,North,California,Furniture,Storage,Drawer Unit,9,291.13,0.1,2358.15,316.5
+ORD-2023-1914,2023-11-22,Standard Class,Home Office,East,Missouri,Office Supplies,Paper,Sticky Notes,7,13.98,0.3,68.5,16.17
+ORD-2023-1915,2023-09-10,Second Class,Home Office,South,Indiana,Furniture,Bookcases,Cabinet,10,135.11,0.0,1351.1,215.96
+ORD-2023-1916,2023-11-23,First Class,Home Office,East,Arizona,Furniture,Chairs,Task Chair,7,764.26,0.3,3744.87,643.52
+ORD-2023-1917,2023-02-10,Second Class,Corporate,South,Texas,Technology,Laptops,ThinkPad X1,6,881.34,0.0,5288.04,1335.69
+ORD-2023-1918,2023-04-06,First Class,Consumer,North,North Carolina,Office Supplies,Paper,Graph Paper,1,44.36,0.0,44.36,11.51
+ORD-2023-1919,2023-08-25,Second Class,Consumer,Central,California,Office Supplies,Pens,Ballpoint Set,6,74.18,0.2,356.06,127.77
+ORD-2023-1920,2023-10-29,Standard Class,Corporate,South,New Jersey,Office Supplies,Pens,Gel Pens,6,19.42,0.3,81.56,24.45
+ORD-2023-1921,2023-09-30,Standard Class,Corporate,West,Maryland,Office Supplies,Envelopes,Padded Envelopes,2,37.8,0.0,75.6,26.05
+ORD-2023-1922,2023-09-29,Same Day,Corporate,North,California,Furniture,Bookcases,Floating Shelf,3,200.05,0.1,540.14,76.91
+ORD-2023-1923,2023-01-12,Second Class,Corporate,North,Washington,Office Supplies,Envelopes,Bubble Mailers,10,42.6,0.0,426.0,165.54
+ORD-2023-1924,2023-10-20,Same Day,Home Office,North,Virginia,Technology,Laptops,HP Spectre,4,656.36,0.0,2625.44,622.74
+ORD-2023-1925,2023-12-07,Same Day,Corporate,North,Massachusetts,Office Supplies,Envelopes,Bubble Mailers,5,92.77,0.0,463.85,130.81
+ORD-2023-1926,2023-01-02,Standard Class,Home Office,Central,Washington,Furniture,Storage,Storage Box,10,781.46,0.3,5470.22,588.67
+ORD-2023-1927,2023-04-25,First Class,Consumer,West,Colorado,Office Supplies,Paper,Graph Paper,4,70.01,0.0,280.04,59.95
+ORD-2023-1928,2023-11-04,First Class,Corporate,South,Georgia,Office Supplies,Binders,Spiral Binder,3,23.98,0.0,71.94,18.9
+ORD-2023-1929,2023-01-16,Same Day,Consumer,West,Georgia,Office Supplies,Envelopes,Business Envelopes,3,15.56,0.2,37.34,13.47
+ORD-2023-1930,2023-03-23,Standard Class,Home Office,West,Arizona,Furniture,Chairs,Ergonomic Pro,9,700.76,0.1,5676.16,1085.18
+ORD-2023-1931,2023-10-03,Standard Class,Corporate,East,Michigan,Office Supplies,Paper,Graph Paper,7,8.79,0.1,55.38,18.77
+ORD-2023-1932,2023-09-19,First Class,Consumer,South,Maryland,Furniture,Chairs,Ergonomic Pro,2,343.85,0.0,687.7,128.72
+ORD-2023-1933,2023-09-05,Standard Class,Home Office,West,Massachusetts,Furniture,Chairs,Task Chair,8,625.03,0.3,3500.17,507.6
+ORD-2023-1934,2023-08-19,Second Class,Consumer,North,Indiana,Office Supplies,Pens,Ballpoint Set,5,58.54,0.3,204.89,53.77
+ORD-2023-1935,2023-03-23,Same Day,Home Office,Central,Michigan,Office Supplies,Pens,Gel Pens,3,18.92,0.0,56.76,20.7
+ORD-2023-1936,2023-05-12,Standard Class,Consumer,West,North Carolina,Technology,Laptops,ThinkPad X1,6,1095.65,0.1,5916.51,1283.65
+ORD-2023-1937,2023-03-29,First Class,Home Office,North,Washington,Office Supplies,Binders,Folder Pack,8,50.79,0.1,365.69,135.85
+ORD-2023-1938,2023-01-08,Second Class,Consumer,East,Illinois,Furniture,Tables,L-Shaped Desk,5,604.71,0.0,3023.55,414.48
+ORD-2023-1939,2023-08-24,Second Class,Home Office,Central,Virginia,Office Supplies,Paper,Legal Pad,1,36.3,0.0,36.3,9.4
+ORD-2023-1940,2023-10-01,Second Class,Home Office,Central,Georgia,Technology,Phones,OnePlus 11,5,1206.04,0.0,6030.2,1110.41
+ORD-2023-1941,2023-08-22,Second Class,Consumer,West,New York,Technology,Accessories,USB Hub,3,807.71,0.2,1938.5,493.43
+ORD-2023-1942,2023-09-02,Standard Class,Home Office,South,Ohio,Technology,Phones,Pixel 7,8,218.79,0.2,1400.26,324.58
+ORD-2023-1943,2023-11-03,Same Day,Consumer,South,Ohio,Furniture,Chairs,Mesh Chair,10,522.38,0.0,5223.8,666.86
+ORD-2023-1944,2023-07-28,Same Day,Corporate,Central,Indiana,Furniture,Storage,Storage Box,5,295.74,0.0,1478.7,200.66
+ORD-2023-1945,2023-12-14,Second Class,Consumer,Central,Tennessee,Office Supplies,Pens,Gel Pens,1,49.7,0.0,49.7,12.04
+ORD-2023-1946,2023-08-10,Second Class,Home Office,North,Ohio,Technology,Monitors,"Samsung 32""",2,1156.14,0.0,2312.28,590.02
+ORD-2023-1947,2023-08-30,Second Class,Home Office,East,New Jersey,Office Supplies,Pens,Marker Pack,3,21.32,0.0,63.96,20.46
+ORD-2023-1948,2023-03-22,First Class,Home Office,North,Georgia,Office Supplies,Envelopes,Business Envelopes,5,33.84,0.0,169.2,44.86
+ORD-2023-1949,2023-07-01,Same Day,Home Office,North,Arizona,Furniture,Bookcases,Cabinet,1,370.94,0.0,370.94,60.51
+ORD-2023-1950,2023-03-13,First Class,Consumer,South,Michigan,Furniture,Chairs,Executive Chair,6,387.8,0.2,1861.44,289.26
+ORD-2023-1951,2023-04-13,Standard Class,Consumer,West,Georgia,Office Supplies,Envelopes,Padded Envelopes,3,73.52,0.1,198.5,75.7
+ORD-2023-1952,2023-01-24,Same Day,Corporate,South,Texas,Office Supplies,Envelopes,Bubble Mailers,2,56.1,0.1,100.98,37.99
+ORD-2023-1953,2023-02-26,Same Day,Home Office,South,Illinois,Technology,Phones,Pixel 7,3,905.22,0.1,2444.09,455.5
+ORD-2023-1954,2023-10-21,Standard Class,Home Office,Central,Illinois,Office Supplies,Pens,Highlighters,2,75.21,0.0,150.42,56.09
+ORD-2023-1955,2023-08-17,Same Day,Consumer,West,Virginia,Technology,Accessories,Webcam HD,6,338.53,0.2,1624.94,410.61
+ORD-2023-1956,2023-01-12,Same Day,Corporate,West,Texas,Technology,Monitors,ViewSonic,9,137.42,0.2,989.42,209.47
+ORD-2023-1957,2023-01-17,First Class,Home Office,Central,New York,Furniture,Storage,Drawer Unit,2,781.44,0.2,1250.3,149.09
+ORD-2023-1958,2023-09-20,Same Day,Consumer,East,North Carolina,Office Supplies,Envelopes,Bubble Mailers,8,75.2,0.3,421.12,113.48
+ORD-2023-1959,2023-04-04,Same Day,Consumer,Central,Maryland,Furniture,Storage,Shelf Unit,5,676.32,0.0,3381.6,453.18
+ORD-2023-1960,2023-03-19,Second Class,Home Office,North,Maryland,Technology,Accessories,Webcam HD,6,1345.2,0.0,8071.2,2066.51
+ORD-2023-1961,2023-04-16,Standard Class,Home Office,North,Illinois,Technology,Phones,iPhone 14,9,555.35,0.0,4998.15,1203.94
+ORD-2023-1962,2023-04-14,Second Class,Consumer,North,Virginia,Technology,Monitors,"Samsung 32""",1,249.1,0.1,224.19,35.28
+ORD-2023-1963,2023-04-17,Second Class,Corporate,South,Ohio,Technology,Monitors,ViewSonic,7,905.81,0.2,5072.54,1392.68
+ORD-2023-1964,2023-09-22,First Class,Corporate,East,New Jersey,Technology,Laptops,Dell XPS,7,326.92,0.0,2288.44,496.8
+ORD-2023-1965,2023-09-18,Same Day,Corporate,East,Washington,Furniture,Chairs,Ergonomic Pro,2,760.93,0.1,1369.67,260.42
+ORD-2023-1966,2023-11-30,Standard Class,Corporate,North,North Carolina,Technology,Phones,OnePlus 11,6,115.79,0.0,694.74,118.72
+ORD-2023-1967,2023-03-21,Second Class,Consumer,West,Michigan,Office Supplies,Envelopes,Letter Envelopes,6,44.83,0.0,268.98,101.82
+ORD-2023-1968,2023-03-19,Same Day,Consumer,West,Ohio,Furniture,Chairs,Executive Chair,5,348.69,0.2,1394.76,186.75
+ORD-2023-1969,2023-01-14,Second Class,Home Office,North,Arizona,Technology,Monitors,"Dell 27""",1,832.24,0.0,832.24,145.54
+ORD-2023-1970,2023-01-08,Standard Class,Consumer,North,Tennessee,Technology,Phones,OnePlus 11,8,1475.88,0.0,11807.04,3153.81
+ORD-2023-1971,2023-11-23,Second Class,Corporate,East,New Jersey,Furniture,Storage,Shelf Unit,9,521.8,0.1,4226.58,631.25
+ORD-2023-1972,2023-10-20,Second Class,Consumer,West,New York,Technology,Laptops,MacBook Pro,2,1090.04,0.0,2180.08,400.83
+ORD-2023-1973,2023-04-05,First Class,Consumer,North,Arizona,Furniture,Storage,Drawer Unit,6,497.15,0.0,2982.9,514.0
+ORD-2023-1974,2023-07-17,Standard Class,Consumer,East,Georgia,Technology,Laptops,Dell XPS,3,625.31,0.0,1875.93,335.38
+ORD-2023-1975,2023-10-23,First Class,Home Office,South,Missouri,Furniture,Tables,Folding Table,8,281.1,0.0,2248.8,304.38
+ORD-2023-1976,2023-04-06,Standard Class,Home Office,North,New Jersey,Furniture,Storage,Shelf Unit,9,643.01,0.0,5787.09,1110.12
+ORD-2023-1977,2023-03-06,First Class,Consumer,East,Illinois,Technology,Monitors,"Dell 27""",6,495.19,0.0,2971.14,836.53
+ORD-2023-1978,2023-09-16,Second Class,Home Office,West,California,Furniture,Tables,Conference Table,4,334.83,0.0,1339.32,208.48
+ORD-2023-1979,2023-09-29,Second Class,Home Office,Central,Virginia,Technology,Accessories,Keyboard Pro,3,195.2,0.2,468.48,86.14
+ORD-2023-1980,2023-03-19,Standard Class,Corporate,Central,Washington,Office Supplies,Envelopes,Bubble Mailers,5,45.02,0.1,202.59,59.61
+ORD-2023-1981,2023-03-11,First Class,Home Office,North,Ohio,Technology,Phones,Pixel 7,10,911.28,0.0,9112.8,1576.34
+ORD-2023-1982,2023-03-24,Second Class,Corporate,West,Georgia,Furniture,Tables,Folding Table,6,773.62,0.1,4177.55,485.07
+ORD-2023-1983,2023-10-27,First Class,Home Office,West,New Jersey,Technology,Monitors,LG UltraWide,1,973.3,0.3,681.31,158.74
+ORD-2023-1984,2023-04-29,Standard Class,Consumer,South,New Jersey,Furniture,Chairs,Mesh Chair,5,109.5,0.0,547.5,63.05
+ORD-2023-1985,2023-08-27,Second Class,Corporate,South,Indiana,Office Supplies,Binders,Clip Binder,2,96.17,0.0,192.34,48.75
+ORD-2023-1986,2023-12-07,Standard Class,Consumer,South,North Carolina,Office Supplies,Envelopes,Business Envelopes,5,36.24,0.3,126.84,45.73
+ORD-2023-1987,2023-07-02,Same Day,Consumer,East,Georgia,Technology,Phones,OnePlus 11,10,678.96,0.3,4752.72,1037.98
+ORD-2023-1988,2023-11-07,Standard Class,Home Office,Central,Maryland,Furniture,Storage,Filing Cabinet,2,164.58,0.0,329.16,51.75
+ORD-2023-1989,2023-12-30,Same Day,Corporate,Central,Massachusetts,Furniture,Storage,Filing Cabinet,10,106.84,0.3,747.88,128.63
+ORD-2023-1990,2023-08-10,First Class,Home Office,East,Florida,Technology,Laptops,Dell XPS,5,1384.97,0.0,6924.85,1394.21
+ORD-2023-1991,2023-12-16,Standard Class,Corporate,North,New Jersey,Furniture,Tables,L-Shaped Desk,8,537.06,0.0,4296.48,532.09
+ORD-2023-1992,2023-10-08,Same Day,Consumer,North,New York,Office Supplies,Envelopes,Padded Envelopes,6,81.49,0.0,488.94,130.54
+ORD-2023-1993,2023-06-06,Same Day,Corporate,East,Pennsylvania,Office Supplies,Paper,Graph Paper,7,51.12,0.0,357.84,127.06
+ORD-2023-1994,2023-07-05,Second Class,Consumer,West,Maryland,Technology,Accessories,Logitech Mouse,5,1367.8,0.2,5471.2,1231.29
+ORD-2023-1995,2023-07-23,Standard Class,Consumer,Central,Colorado,Office Supplies,Paper,Legal Pad,7,37.32,0.0,261.24,73.52
+ORD-2023-1996,2023-07-17,Second Class,Corporate,East,Massachusetts,Office Supplies,Pens,Ballpoint Set,1,99.3,0.0,99.3,29.69
+ORD-2023-1997,2023-12-22,Second Class,Home Office,West,Illinois,Technology,Laptops,HP Spectre,1,480.35,0.1,432.32,114.39
+ORD-2023-1998,2023-08-01,Same Day,Consumer,Central,Maryland,Office Supplies,Binders,Clip Binder,7,98.28,0.0,687.96,197.88
+ORD-2023-1999,2023-07-06,Second Class,Home Office,West,New Jersey,Furniture,Bookcases,5-Shelf Bookcase,4,496.85,0.2,1589.92,268.3
